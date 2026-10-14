@@ -14,10 +14,10 @@ export async function hasVoice(lang: string): Promise<boolean> {
 }
 
 export type SpeakResult = "ok" | "no-voice";
-export async function speak(text: string, lang: string, onDone?: () => void): Promise<SpeakResult> {
+export async function speak(text: string, lang: string, onDone?: () => void, rate?: number): Promise<SpeakResult> {
   Speech.stop();
   if (!(await hasVoice(lang))) return "no-voice";
-  Speech.speak(text, { language: TAG[lang] ?? lang, rate: lang === "ar" ? 0.8 : 0.92, onDone, onStopped: onDone, onError: onDone });
+  Speech.speak(text, { language: TAG[lang] ?? lang, rate: rate ?? (lang === "ar" ? 0.8 : 0.92), onDone, onStopped: onDone, onError: onDone });
   return "ok";
 }
 export const stopSpeaking = () => Speech.stop();

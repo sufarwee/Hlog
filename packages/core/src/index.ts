@@ -16,3 +16,4 @@ export * from "./quiz";
 export * from "./userdata";
 export * from "./packs";
 export * from "./words";
+export * from "./phrases";

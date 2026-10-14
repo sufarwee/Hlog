@@ -65,3 +65,18 @@ test("ไฮไลต์+โน้ต: เพิ่ม/ลำดับตาม�
   expect((await ud.listHighlights(7, "en")).length).toBe(1); expect((await ud.listAllHighlights()).length).toBe(2);
   expect(await ud.dirtyCount()).toBeGreaterThan(3);
 });
+
+test("Reels ของฉัน: เก็บสไลด์+โน้ต+ลายเส้น / แก้บางส่วนไม่ทับส่วนอื่น / ลบแล้วเก็บใหม่ได้ / จำกัดขนาดลายเส้น", async () => {
+  const ud = await make();
+  const id = await ud.saveReel(7, 2, "en", "rather, the strong man is the one", { note: "จำง่าย" });
+  expect(id).toBe("r7:2");
+  await ud.saveReel(7, 2, "en", "rather, the strong man is the one", { drawing: '[{"c":"#fff","w":3,"p":[[0.1,0.2],[0.3,0.4]]}]' });
+  const r = (await ud.getReel(7, 2))!; expect(r.note).toBe("จำง่าย"); expect(r.drawing).toContain("0.1");
+  await ud.saveReel(7, 2, "en", "x", { note: "  " });                       // โน้ตว่าง = ลบโน้ต แต่ยังเก็บลายเส้น
+  expect((await ud.getReel(7, 2))!.note).toBeNull(); expect((await ud.getReel(7, 2))!.drawing).not.toBeNull();
+  await ud.saveReel(7, 3, "en", "y", { drawing: "z".repeat(300_000) });      // ใหญ่เกิน → ไม่เก็บลายเส้น
+  expect((await ud.getReel(7, 3))!.drawing).toBeNull();
+  expect((await ud.listReels()).length).toBe(2);
+  await ud.removeReel(7, 2); expect(await ud.getReel(7, 2)).toBeNull(); expect((await ud.listReels()).length).toBe(1);
+  await ud.saveReel(7, 2, "en", "again"); expect((await ud.getReel(7, 2))!.text).toBe("again");
+});

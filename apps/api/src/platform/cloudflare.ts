@@ -13,6 +13,7 @@ export interface Env {
   MICROSOFT_CLIENT_ID?: string; MICROSOFT_CLIENT_SECRET?: string;
   LINE_TH_CLIENT_ID?: string; LINE_TH_CLIENT_SECRET?: string;
   LINE_JP_CLIENT_ID?: string; LINE_JP_CLIENT_SECRET?: string;
+  MS_TRANSLATOR_KEY?: string; MS_TRANSLATOR_REGION?: string;   // Microsoft Translator (ไม่มี key = ใช้ตัวสำรองทดสอบ)
   ENV?: "dev" | "prod";
 }
 

@@ -33,12 +33,14 @@ export function lookupForm(selection: string): string {
 /** ลิงก์ค้นความหมาย (เปิดนอกแอป — ผู้ใช้กดเอง · ไม่ได้เก็บคำแปลของเครื่องแปลไว้ในแอป) */
 export const translateUrl = (text: string, to = "th") => `https://translate.google.com/?sl=en&tl=${to}&text=${encodeURIComponent(lookupForm(text))}&op=translate`;
 
-const STOP = new Set(("about above after again against allah also because been before being between both could does doing during each from further have having here herself himself into itself just more most myself once only other ourselves over same should some such than that their theirs them themselves then there these they this those through under until very were what when where which while who whom will with would your yours yourself yourselves messenger prophet peace blessings upon pleased reported narrated said say says").split(" "));
+const STOP = new Set(("about above after again against allah also because been before being between both could does doing during each from further have having here herself himself into itself just more most myself once only other ourselves over same should some such than that their theirs them themselves then there these they this those through under until very were what when where which while who whom will with would your yours yourself yourselves messenger prophet peace blessings upon pleased reported narrated said say says others other anything something everything whoever whatever things thing person people").split(" "));
 
 /** คำสำคัญสำหรับ "ใบ้": คำที่ยาวและไม่ใช่คำทั่วไป เรียงตามลำดับที่ปรากฏในข้อความ */
 export function hintKeywords(text: string, n = 3): string[] {
+  // ตัดส่วนนำของผู้รายงาน ("Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah said, ...") ออก — ชื่อคนไม่ใช่คำศัพท์สำคัญ
+  const body = text.replace(/^[^"“]{0,160}?(?:reported|narrated|said|stated|related)\b[^:"“]{0,60}[:,]\s*/i, "").replace(/^(?:the )?messenger of allah\b[^:"“]{0,90}(?:said|saying)\b[:,]?\s*/i, "") || text;
   const seen = new Set<string>(), cand: Array<{ w: string; pos: number; len: number }> = [];
-  tokenize(text).filter((t) => t.word).forEach((t, pos) => {
+  tokenize(body).filter((t) => t.word).forEach((t, pos) => {
     const w = t.text.toLowerCase().replace(/['’]s$/, "");
     if (w.length < 5 || STOP.has(w) || seen.has(w)) return;
     seen.add(w); cand.push({ w, pos, len: w.length });

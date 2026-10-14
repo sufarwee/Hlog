@@ -49,6 +49,11 @@ export default function Read() {
         <PageTitle title="อ่าน" subtitle={thaiDate()} />
         {motto !== null && (<View style={{ gap: 10 }}><T size={19} weight="700" accessibilityRole="header">หะดีษประจำวัน</T><HadithCard id={motto} hero /></View>)}
 
+        <View style={{ flexDirection: "row", gap: 10 }}>
+          <View style={{ flex: 1 }}><Button title="มอตโต" icon="sunny-outline" onPress={() => router.push("/motto")} /></View>
+          <View style={{ flex: 1 }}><Button title="Reels" icon="play-circle-outline" variant="primary" onPress={() => router.push("/reels")} /></View>
+        </View>
+
         <Pressable onPress={() => router.push("/browse")} accessibilityRole="button" accessibilityLabel="อ่านตามเล่ม บุคอรี มุสลิม และอีก 4 คัมภีร์">
           {({ pressed }) => (
             <Surface style={{ padding: 16, flexDirection: "row", alignItems: "center", gap: 14, opacity: pressed ? 0.85 : 1 }}>

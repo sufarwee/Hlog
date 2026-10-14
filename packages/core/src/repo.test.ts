@@ -207,3 +207,14 @@ describe.skipIf(!ready)("อ่านตามเล่ม → เล่มย�
     expect(rows[0]!.ar.length).toBeGreaterThan(5);
   });
 });
+
+describe.skipIf(!ready)("ชุดหะดีษรายวัน (Reels)", () => {
+  const db = new Database(EMB, { readonly: true });
+  const q: Query = async (sql, p = []) => db.query(sql).all(...(p as any[])) as any[];
+  const th = createRepo(q, { lang: "th", location: "main" });
+  test("วันเดียวกันได้ชุดเดียวกัน · ต่างวันต่างชุด · ไม่ซ้ำ · ทุกบทมีคำแปลไทยและไม่ใช่เกรดอ่อน", async () => {
+    const a = await th.dailySet("2026-10-15", 8), b = await th.dailySet("2026-10-15", 8), c = await th.dailySet("2026-10-16", 8);
+    expect(a).toEqual(b); expect(a).not.toEqual(c); expect(new Set(a).size).toBe(a.length); expect(a.length).toBeGreaterThan(3);
+    for (const id of a) { const h = (await th.getHadith(id))!; expect(h.local?.lang).toBe("th"); expect(["daif", "mawdu"]).not.toContain(h.grade); }
+  });
+});

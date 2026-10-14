@@ -3,6 +3,7 @@ import { cors } from "hono/cors";
 import { createAuth, enabledProviders } from "./auth";
 import type { Env } from "./platform/cloudflare";
 import { me } from "./me";
+import { tr } from "./translate";
 
 const app = new Hono<{ Bindings: Env }>();
 
@@ -35,6 +36,8 @@ app.get("/bundle/:file", async (c) => {
   h.set("etag", obj.httpEtag);
   return new Response(obj.body, { headers: h });
 });
+
+app.route("/tr", tr);   // แปลคำ/วลีเพื่อการเรียนรู้ (D-034)
 
 app.get("/health", (c) => c.json({ ok: true }));
 

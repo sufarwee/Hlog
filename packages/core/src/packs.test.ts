@@ -1,5 +1,5 @@
 // รวม pack เข้า embedded.db จริง: ATTACH full + en-sunnah → หะดีษที่เดิมไม่มีในแอปต้องอ่านได้ พร้อมอังกฤษและที่มา
-import { test, expect, describe } from "bun:test";
+import { test, expect, describe, setDefaultTimeout } from "bun:test";
 import { Database } from "bun:sqlite";
 import { copyFileSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { gunzipSync } from "node:zlib";
@@ -21,6 +21,7 @@ describe("installable", () => {
 });
 
 describe.skipIf(!ready)("รวม pack เข้า embedded.db จริง", () => {
+  setDefaultTimeout(60_000);   // แตกไฟล์ pack ใหญ่ ใช้เวลาตามความเร็วเครื่อง
   const dir = mkdtempSync(tmpdir() + "/hlog-pack-");
   const main = dir + "/main.db"; copyFileSync(EMB, main);
   const latest = JSON.parse(readFileSync(B + "latest.json", "utf8"));

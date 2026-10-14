@@ -9,7 +9,7 @@ import { useTheme } from "@/theme/ThemeProvider";
 // แท็บ "ทดสอบ" (ห้ามใช้คำว่า "เล่น" — ui-v2-brief.md) แบ่งหมวดจากทะเบียน (core/games.ts) — เพิ่มรายการใหม่ไม่ต้องแก้ไฟล์นี้
 const ROUTE: Record<string, string> = { quiz: "/quiz", flashcard: "/cards", puzzle: "/puzzle" };
 const ICON: Record<string, keyof typeof Ionicons.glyphMap> = { quiz: "checkbox-outline", flashcard: "albums-outline", puzzle: "grid-outline", crossword: "apps-outline" };
-const SUB: Record<string, string> = { quiz: "10 ข้อ · 3 ระดับ", flashcard: "ทบทวนเว้นระยะ ให้จำได้นาน", puzzle: "ต่อภาพกิจกรรมทางศาสนา แล้วอ่านหะดีษสั้น" };
+const SUB: Record<string, string> = { quiz: "10 ข้อ · 3 ระดับ", flashcard: "ใบ้คำศัพท์ ลองแปลเอง แล้วดูเฉลย · ฝึกฟังและออกเสียง", puzzle: "ต่อภาพกิจกรรมทางศาสนา แล้วอ่านหะดีษสั้น" };
 
 export default function TestTab() {
   const router = useRouter();

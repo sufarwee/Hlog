@@ -17,6 +17,7 @@ CREATE TABLE IF NOT EXISTS cards (id TEXT PRIMARY KEY, hadith_id INTEGER NOT NUL
 CREATE TABLE IF NOT EXISTS slots (id TEXT PRIMARY KEY, slot_no INTEGER NOT NULL, time_local TEXT NOT NULL, label TEXT NOT NULL, enabled INTEGER NOT NULL DEFAULT 1, updated_at INTEGER NOT NULL, deleted_at INTEGER, dirty INTEGER NOT NULL DEFAULT 1);
 CREATE TABLE IF NOT EXISTS progress (id TEXT PRIMARY KEY, game TEXT NOT NULL, level_id TEXT NOT NULL, score INTEGER NOT NULL DEFAULT 0, best INTEGER NOT NULL DEFAULT 0, stars INTEGER NOT NULL DEFAULT 0, plays INTEGER NOT NULL DEFAULT 0, completed_at INTEGER, updated_at INTEGER NOT NULL, deleted_at INTEGER, dirty INTEGER NOT NULL DEFAULT 1);
 CREATE TABLE IF NOT EXISTS highlights (id TEXT PRIMARY KEY, hadith_id INTEGER NOT NULL, lang TEXT NOT NULL, w_from INTEGER NOT NULL, w_to INTEGER NOT NULL, quote TEXT NOT NULL, note TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, deleted_at INTEGER, dirty INTEGER NOT NULL DEFAULT 1);
+CREATE TABLE IF NOT EXISTS reels (id TEXT PRIMARY KEY, hadith_id INTEGER NOT NULL, slide INTEGER NOT NULL, lang TEXT NOT NULL, text TEXT NOT NULL, note TEXT, drawing TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, deleted_at INTEGER, dirty INTEGER NOT NULL DEFAULT 1);
 CREATE TABLE IF NOT EXISTS events (id TEXT PRIMARY KEY, type TEXT NOT NULL, ref_id TEXT, meta TEXT, at INTEGER NOT NULL, dirty INTEGER NOT NULL DEFAULT 1);
 `;
 /** ประเภทเหตุการณ์ที่ "มีค่า" — นับเพื่อเชิญ login แบบเบา (shouldPromptLogin) */
@@ -25,6 +26,8 @@ export const VALUABLE_EVENTS = ["bookmark", "card_add", "quiz_done", "puzzle_don
 export interface BookmarkRow { id: string; hadithId: number; folderId: string | null; note: string | null; createdAt: number; updatedAt: number }
 /** ข้อความที่ผู้ใช้เลือกในหน้าอ่าน (ไฮไลต์) + โน้ตส่วนตัวถ้ามี · ตำแหน่งนับเป็น "ลำดับคำ" ในคำแปลภาษา lang */
 export interface HighlightRow { id: string; hadithId: number; lang: string; from: number; to: number; quote: string; note: string | null; createdAt: number; updatedAt: number }
+/** "Reels ของฉัน": สไลด์ (วลี) ที่ผู้ใช้เก็บไว้ + โน้ต + ลายเส้นวาด (JSON เส้นพิกัด 0-1) · id = r<hadithId>:<slide> ไม่ซ้ำ */
+export interface ReelRow { id: string; hadithId: number; slide: number; lang: string; text: string; note: string | null; drawing: string | null; createdAt: number; updatedAt: number }
 export interface CardRow extends SrsState { id: string; hadithId: number }
 export interface ProgressRow { id: string; game: string; levelId: string; score: number; best: number; stars: number; plays: number }
 
@@ -93,6 +96,24 @@ export async function createUserData(db: Exec, opts: { now?: () => number; uuid?
   }
   async function removeHighlight(id: string) { const t = now(); await db.run("UPDATE highlights SET deleted_at = ?, updated_at = ?, dirty = 1 WHERE id = ?", [t, t, id]); }
 
+  // ---------- Reels ของฉัน ----------
+  const reel = (r: any): ReelRow => ({ id: r.id, hadithId: r.hadith_id, slide: r.slide, lang: r.lang, text: r.text, note: r.note, drawing: r.drawing, createdAt: r.created_at, updatedAt: r.updated_at });
+  const reelId = (hadithId: number, slide: number) => `r${hadithId}:${slide}`;
+  async function saveReel(hadithId: number, slide: number, lang: string, text: string, patch: { note?: string | null; drawing?: string | null } = {}) {
+    const id = reelId(hadithId, slide), t = now();
+    const cur = (await db.all("SELECT note, drawing FROM reels WHERE id = ?", [id]))[0];
+    const note = patch.note !== undefined ? (patch.note?.trim() ? patch.note.trim().slice(0, 2000) : null) : cur?.note ?? null;
+    const drawing = patch.drawing !== undefined ? (patch.drawing && patch.drawing.length <= 200_000 ? patch.drawing : null) : cur?.drawing ?? null;   // กันไฟล์ลายเส้นใหญ่เกิน
+    await db.run(`INSERT INTO reels (id,hadith_id,slide,lang,text,note,drawing,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?)
+      ON CONFLICT(id) DO UPDATE SET lang=excluded.lang, text=excluded.text, note=excluded.note, drawing=excluded.drawing, deleted_at=NULL, updated_at=excluded.updated_at, dirty=1`,
+      [id, hadithId, slide, lang, text.slice(0, 600), note, drawing, t, t]);
+    if (!cur) await event("reel_save", hadithId, { slide });
+    return id;
+  }
+  const getReel = async (hadithId: number, slide: number): Promise<ReelRow | null> => { const r = (await db.all("SELECT * FROM reels WHERE id = ? AND deleted_at IS NULL", [reelId(hadithId, slide)]))[0]; return r ? reel(r) : null; };
+  const listReels = async (): Promise<ReelRow[]> => (await db.all("SELECT * FROM reels WHERE deleted_at IS NULL ORDER BY updated_at DESC")).map(reel);
+  async function removeReel(hadithId: number, slide: number) { const t = now(); await db.run("UPDATE reels SET deleted_at = ?, updated_at = ?, dirty = 1 WHERE id = ?", [t, t, reelId(hadithId, slide)]); }
+
   // ---------- บัตรทบทวนหะดีษ (SRS) ----------
   const card = (r: any): CardRow => ({ id: r.id, hadithId: r.hadith_id, interval: r.srs_interval, ease: r.srs_ease, reps: r.srs_reps, due: r.srs_due });
   async function addCard(hadithId: number, today: number) {
@@ -143,10 +164,10 @@ export async function createUserData(db: Exec, opts: { now?: () => number; uuid?
 
   // ---------- เตรียม sync (ใช้ตอนทำ client sync) ----------
   async function dirtyCount() {
-    let n = 0; for (const t of ["folders", "bookmarks", "cards", "slots", "progress", "highlights", "events"]) n += (await db.all(`SELECT COUNT(*) n FROM ${t} WHERE dirty = 1`))[0].n; return n;
+    let n = 0; for (const t of ["folders", "bookmarks", "cards", "slots", "progress", "highlights", "reels", "events"]) n += (await db.all(`SELECT COUNT(*) n FROM ${t} WHERE dirty = 1`))[0].n; return n;
   }
 
   return { event, valuableActions, isBookmarked, toggleBookmark, listBookmarks, setNote, moveBookmark, createFolder, listFolders, deleteFolder,
-    addHighlight, listHighlights, listAllHighlights, setHighlightNote, removeHighlight, addCard, hasCard, listCards, dueToday, reviewCard, removeCard, getSlots, saveSlots, recordResult, getProgress, dirtyCount };
+    addHighlight, listHighlights, listAllHighlights, setHighlightNote, removeHighlight, saveReel, getReel, listReels, removeReel, addCard, hasCard, listCards, dueToday, reviewCard, removeCard, getSlots, saveSlots, recordResult, getProgress, dirtyCount };
 }
 export type UserData = Awaited<ReturnType<typeof createUserData>>;

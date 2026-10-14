@@ -44,6 +44,14 @@ export default function Library() {
         </Surface>
       </Pressable>
 
+      <Pressable onPress={() => router.push("/reels/saved")} accessibilityRole="button" accessibilityLabel="Reels ของฉัน สไลด์ที่เก็บไว้">
+        <Surface style={{ padding: 16, flexDirection: "row", alignItems: "center", gap: 14 }}>
+          <View style={{ width: 48, height: 48, borderRadius: 14, backgroundColor: theme.accent + "1F", alignItems: "center", justifyContent: "center" }}><DecoIcon name="albums-outline" size={24} color={theme.accent} /></View>
+          <View style={{ flex: 1 }}><T weight="700">Reels ของฉัน</T><T size={14} muted>วลีที่เก็บไว้ พร้อมโน้ตและลายเส้น</T></View>
+          <DecoIcon name="chevron-forward" size={20} color={theme.textMuted} />
+        </Surface>
+      </Pressable>
+
       {hls.length > 0 && (
         <View style={{ gap: 10 }}>
           <T size={19} weight="700" accessibilityRole="header">ไฮไลต์และโน้ต</T>

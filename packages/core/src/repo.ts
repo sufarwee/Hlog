@@ -117,6 +117,15 @@ export function createRepo(q: Query, opts: { lang: string; location: LangLocatio
     return ids[hashString(dateKey) % ids.length]!;
   }
 
+  /** ชุดหะดีษรายวันสำหรับ Reels: n บทสั้น เศาะฮีห์/ไม่อ่อน มีคำแปลภาษาผู้ใช้ — ทุกคนที่ใช้ภาษาเดียวกันได้ชุดเดียวกันในวันเดียวกัน (จบเป็นชุด ไม่ไหลไม่รู้จบ) */
+  async function dailySet(dateKey: string, n = 8): Promise<number[]> {
+    const ids = (await q(`${POOL} and h.is_short = 1 order by h.id`, [localLang])).map((r) => r.id as number);
+    if (ids.length <= n) return ids;
+    const out: number[] = []; let i = hashString(dateKey) % ids.length; const step = 1 + (hashString(dateKey + "#") % Math.max(1, Math.floor(ids.length / n)));
+    while (out.length < n) { const id = ids[i % ids.length]!; if (!out.includes(id)) out.push(id); i += step + (out.length % 3); }
+    return out;
+  }
+
   async function random(n = 1, exclude: number[] = []): Promise<number[]> {
     const ex = exclude.length ? `and h.id not in (${exclude.map(() => "?").join(",")})` : "";
     return (await q(`${POOL} ${ex} order by random() limit ?`, [localLang, ...exclude, n])).map((r) => r.id);
@@ -212,7 +221,7 @@ export function createRepo(q: Query, opts: { lang: string; location: LangLocatio
       .map((r) => ({ id: r.id, key: r.image_key, titleTh: r.title_th, titleEn: r.title_en, grid: r.grid, hadithId: r.hadith_id }));
   }
 
-  return { books, sections, sectionHadith, getHadith, motto, random, moods, byMood, pickForMood, quizPool, puzzles, lang: localLang };
+  return { books, sections, sectionHadith, getHadith, motto, dailySet, random, moods, byMood, pickForMood, quizPool, puzzles, lang: localLang };
 }
 
 function safeJson(s: string | null): string[] { try { const v = JSON.parse(s ?? "[]"); return Array.isArray(v) ? v : []; } catch { return []; } }

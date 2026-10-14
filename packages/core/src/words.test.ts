@@ -23,6 +23,11 @@ describe("hintKeywords", () => {
     const k = hintKeywords(en); expect(k.length).toBe(3); expect(k).toContain("overpower"); expect(k).toContain("controls");
     expect(en.toLowerCase().indexOf(k[0]!)).toBeLessThan(en.toLowerCase().indexOf(k[2]!));
   });
+  test("ไม่เอาชื่อผู้รายงาน/คำนำ (Hurayrah, Messenger) มาเป็นคำใบ้", () => {
+    const k = hintKeywords(en); expect(k).not.toContain("hurayrah"); expect(k).not.toContain("messenger");
+    const k2 = hintKeywords(`‘Ā’ishah (may Allah be pleased with her) reported: The Messenger of Allah (may Allah's peace and blessings be upon him) said: "The proficient reciter of the Qur’an will be with the noble and obedient angel-scribes."`);
+    expect(k2.some((w) => ["proficient", "reciter", "obedient", "angel-scribes", "noble"].includes(w))).toBe(true); expect(k2).not.toContain("ishah");
+  });
   test("ไม่มีคำสำคัญ → ว่าง ไม่พัง", () => { expect(hintKeywords("It is so.")).toEqual([]); });
 });
 test("makeUuid: รูปแบบ v4 และไม่ซ้ำ แม้ไม่มี crypto", () => {
