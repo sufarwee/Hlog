@@ -1,0 +1,11 @@
+{
+  "name": "hlog-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    { "binding": "DB", "database_name": "hlog", "database_id": "REPLACE_AFTER_wrangler_d1_create", "migrations_dir": "../../packages/db/migrations" }
+  ],
+  "r2_buckets": [{ "binding": "BUNDLES", "bucket_name": "hlog-bundles" }],
+  "vars": { "ENV": "dev", "BETTER_AUTH_URL": "http://localhost:8787" }
+}

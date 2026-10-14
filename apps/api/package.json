@@ -1,0 +1,26 @@
+{
+  "name": "@hlog/api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "typecheck": "tsc -p .",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@better-auth/expo": "^1.7.7",
+    "@hlog/core": "workspace:*",
+    "@hlog/db": "workspace:*",
+    "better-auth": "^1.7.7",
+    "drizzle-orm": "^0.45.4",
+    "hono": "^4.13.13",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "latest",
+    "typescript": "^5.9.0",
+    "@cloudflare/workers-types": "latest",
+    "@types/bun": "latest"
+  }
+}

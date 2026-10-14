@@ -1,0 +1,121 @@
+{
+  "_note": "ชื่อผู้ให้เกรด/ผู้รวบรวม — การทับศัพท์ไทยเป็นร่างของ Claude (2026-10-14) เจ้าของตรวจ/แก้ได้ · เพิ่มภาษาอื่นได้โดยเพิ่ม key name_<lang>/title_<lang>",
+  "graders": [
+    {
+      "id": "Al-Albani",
+      "title_th": "เชค",
+      "title_en": "Shaykh",
+      "name_th": "มุหัมมัด นาศิรุดดีน อัล-อัลบานีย์",
+      "name_en": "Muhammad Nasir al-Din al-Albani",
+      "name_ar": "محمد ناصر الدين الألباني"
+    },
+    {
+      "id": "Zubair Ali Zai",
+      "title_th": "เชค",
+      "title_en": "Shaykh",
+      "name_th": "ซุบัยร์ อะลี ซัย",
+      "name_en": "Zubair Ali Zai",
+      "name_ar": "زبير علي زئي"
+    },
+    {
+      "id": "Shuaib Al Arnaut",
+      "title_th": "เชค",
+      "title_en": "Shaykh",
+      "name_th": "ชุอัยบ์ อัล-อัรนาอูฏ",
+      "name_en": "Shu'ayb al-Arna'ut",
+      "name_ar": "شعيب الأرناؤوط"
+    },
+    {
+      "id": "Abu Ghuddah",
+      "title_th": "เชค",
+      "title_en": "Shaykh",
+      "name_th": "อับดุลฟัตตาห์ อบู ฆุดดะฮ์",
+      "name_en": "Abd al-Fattah Abu Ghuddah",
+      "name_ar": "عبد الفتاح أبو غدة"
+    },
+    {
+      "id": "Muhammad Muhyi Al-Din Abdul Hamid",
+      "title_th": "เชค",
+      "title_en": "Shaykh",
+      "name_th": "มุหัมมัด มุห์ยิดดีน อับดุลหะมีด",
+      "name_en": "Muhammad Muhyi al-Din Abd al-Hamid",
+      "name_ar": "محمد محيي الدين عبد الحميد"
+    },
+    {
+      "id": "Muhammad Fouad Abd al-Baqi",
+      "title_th": "",
+      "title_en": "",
+      "name_th": "มุหัมมัด ฟุอาด อับดุลบากี",
+      "name_en": "Muhammad Fu'ad Abd al-Baqi",
+      "name_ar": "محمد فؤاد عبد الباقي"
+    },
+    {
+      "id": "Ahmad Muhammad Shakir",
+      "title_th": "เชค",
+      "title_en": "Shaykh",
+      "name_th": "อะห์มัด มุหัมมัด ชากิร",
+      "name_en": "Ahmad Muhammad Shakir",
+      "name_ar": "أحمد محمد شاكر"
+    },
+    {
+      "id": "Bashar Awad Maarouf",
+      "title_th": "ดร.",
+      "title_en": "Dr.",
+      "name_th": "บัชชาร เอาวาด มะอ์รูฟ",
+      "name_en": "Bashar Awad Maarouf",
+      "name_ar": "بشار عواد معروف"
+    },
+    {
+      "id": "HadeethEnc",
+      "title_th": "",
+      "title_en": "",
+      "name_th": "คณะผู้จัดทำ HadeethEnc",
+      "name_en": "HadeethEnc editorial team",
+      "name_ar": "فريق موسوعة الأحاديث"
+    }
+  ],
+  "compilers": {
+    "bukhari": {
+      "title_th": "อิมาม",
+      "title_en": "Imam",
+      "name_th": "อัล-บุคอรีย์",
+      "name_en": "al-Bukhari",
+      "name_ar": "البخاري"
+    },
+    "muslim": {
+      "title_th": "อิมาม",
+      "title_en": "Imam",
+      "name_th": "มุสลิม",
+      "name_en": "Muslim",
+      "name_ar": "مسلم"
+    },
+    "abudawud": {
+      "title_th": "อิมาม",
+      "title_en": "Imam",
+      "name_th": "อบู ดาวูด",
+      "name_en": "Abu Dawud",
+      "name_ar": "أبو داود"
+    },
+    "tirmidhi": {
+      "title_th": "อิมาม",
+      "title_en": "Imam",
+      "name_th": "อัต-ติรมีซีย์",
+      "name_en": "at-Tirmidhi",
+      "name_ar": "الترمذي"
+    },
+    "nasai": {
+      "title_th": "อิมาม",
+      "title_en": "Imam",
+      "name_th": "อัน-นะสาอีย์",
+      "name_en": "an-Nasa'i",
+      "name_ar": "النسائي"
+    },
+    "ibnmajah": {
+      "title_th": "อิมาม",
+      "title_en": "Imam",
+      "name_th": "อิบนุ มาญะฮ์",
+      "name_en": "Ibn Majah",
+      "name_ar": "ابن ماجه"
+    }
+  }
+}

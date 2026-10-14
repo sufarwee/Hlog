@@ -1,0 +1,16 @@
+{
+  "name": "hlog",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "cd apps/api && bun run dev",
+    "typecheck": "for d in packages/core packages/db apps/api; do (cd $d && bun run typecheck) || exit 1; done",
+    "test": "cd packages/core && bun test"
+  },
+  "dependencies": {
+    "@hlog/core": "workspace:*"
+  }
+}

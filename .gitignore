@@ -1,0 +1,32 @@
+node_modules/
+.expo/
+dist/
+build/
+.wrangler/
+.dev.vars
+.env
+.env.*
+*.sqlite
+*.sqlite.gz
+*.log
+.DS_Store
+
+# RAGDATA: ไฟล์ใหญ่/ลิขสิทธิ์/ข้อมูลส่วนตัว ไม่ commit
+RAGDATA/hadith-dataset/
+RAGDATA/translations-th/
+RAGDATA/scholars/
+RAGDATA/puzzle-images/*.png
+RAGDATA/puzzle-images/*.jpg
+RAGDATA/puzzle-images/*.webp
+*.sqlite-wal
+*.sqlite-shm
+apps/mobile/assets/data/*.db
+
+# --- เข้มขึ้น (2026-10-15): RAGDATA ทั้งโฟลเดอร์ไม่ขึ้น GitHub (ข้อมูลดิบ/หนังสือลิขสิทธิ์/ภาพอ้างอิงของแอปอื่น/ร่างส่วนตัว) — เก็บแค่ README
+RAGDATA/*
+!RAGDATA/README.md
+tmp/
+*.tsbuildinfo
+.cache/
+**/models/
+data/cache/

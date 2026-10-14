@@ -1,0 +1,13 @@
+{
+  "_note": "ภาพต่อภาพชุด v2 (2026-10-15, ui-v2-brief.md): กิจกรรมทางศาสนาผ่านสิ่งของ ไม่มีคน/ใบหน้า/ตัวหนังสือ — วาดด้วย tools/puzzle-art/gen2.ts · หะดีษคู่ภาพสั้น มีคำแปลไทย เกรดเศาะฮีห์ (Claude เลือก — เจ้าของตรวจได้)",
+  "puzzles": [
+    { "id": 1, "key": "salah",   "title_th": "ละหมาด",                 "title_en": "Prayer",               "hadith_id": 20055200, "grid": 3 },
+    { "id": 2, "key": "wudu",    "title_th": "อาบน้ำละหมาด",           "title_en": "Ablution",             "hadith_id": 10695400, "grid": 3 },
+    { "id": 3, "key": "quran",   "title_th": "อ่านอัลกุรอาน",          "title_en": "Reading the Qur'an",   "hadith_id": 10502700, "grid": 3 },
+    { "id": 4, "key": "adhan",   "title_th": "อะซาน เรียกสู่การละหมาด", "title_en": "The call to prayer",   "hadith_id": 10061100, "grid": 3 },
+    { "id": 5, "key": "iftar",   "title_th": "ละศีลอด",                "title_en": "Breaking the fast",    "hadith_id": 10195700, "grid": 3 },
+    { "id": 6, "key": "sadaqah", "title_th": "ให้ทาน",                  "title_en": "Giving charity",       "hadith_id": 20659200, "grid": 3 },
+    { "id": 7, "key": "dhikr",   "title_th": "รำลึกถึงอัลลอฮ์ (ซิกิร)", "title_en": "Remembrance (dhikr)",  "hadith_id": 10640600, "grid": 3 },
+    { "id": 8, "key": "hajj",    "title_th": "หัจญ์",                   "title_en": "Hajj",                 "hadith_id": 10152100, "grid": 4 }
+  ]
+}

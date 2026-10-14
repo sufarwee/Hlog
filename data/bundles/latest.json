@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "builtAt": "2026-10-14T18:21:30.128Z",
+  "packs": [
+    {
+      "name": "base",
+      "file": "base-v1.sqlite.gz",
+      "gzBytes": 2660012,
+      "sha256": "cfa0713ed9d67bae3f18375aea941ea16e275266a0ae2862767c527e03eb51c0",
+      "embedded": true
+    },
+    {
+      "name": "lang-id",
+      "file": "lang-id-v1.sqlite.gz",
+      "gzBytes": 1850305,
+      "sha256": "6e0ba89fb3631a98ba781c27b943f578d523374c5f16b49aa8606e723ae090e9",
+      "embedded": false
+    },
+    {
+      "name": "lang-zh",
+      "file": "lang-zh-v1.sqlite.gz",
+      "gzBytes": 1175349,
+      "sha256": "db30149bd035fb9e17020af63871e82eb381555f8207fb4947ca0c9a886079d2",
+      "embedded": false
+    },
+    {
+      "name": "lang-km",
+      "file": "lang-km-v1.sqlite.gz",
+      "gzBytes": 1009651,
+      "sha256": "4e6c6f2877c768d2edfefeb3aedee015ee5d0926cda7f42d7258cfa5469769b8",
+      "embedded": false
+    },
+    {
+      "name": "lang-my",
+      "file": "lang-my-v1.sqlite.gz",
+      "gzBytes": 1126502,
+      "sha256": "fad354e9c869833a33f189b81f32ce1b78275230d5a232eb6bbb1aa45d3b197e",
+      "embedded": false
+    },
+    {
+      "name": "lang-th",
+      "file": "lang-th-v1.sqlite.gz",
+      "gzBytes": 1016311,
+      "sha256": "a2774f5c42f595acecbb5f94c16a59a27aeb3a59358c04a79db0706e4c034396",
+      "embedded": true
+    },
+    {
+      "name": "lang-vi",
+      "file": "lang-vi-v1.sqlite.gz",
+      "gzBytes": 1060398,
+      "sha256": "ad01379f9cf0af50fde5008717a2d0072e6f74e89a520e3a7814b897f1b95932",
+      "embedded": false
+    },
+    {
+      "name": "lang-ja",
+      "file": "lang-ja-v1.sqlite.gz",
+      "gzBytes": 233493,
+      "sha256": "0c1c67506b709cd4cf5dec6a6b9ffcf49a319c0804eb76b7384b2042d175fd8f",
+      "embedded": false
+    },
+    {
+      "name": "lang-ms",
+      "file": "lang-ms-v1.sqlite.gz",
+      "gzBytes": 124988,
+      "sha256": "03b0486dc5154abd097831110e64010cf98ff0181123f0e910f583316d50df66",
+      "embedded": false
+    },
+    {
+      "name": "en-sunnah",
+      "file": "en-sunnah-v1.sqlite.gz",
+      "gzBytes": 7099333,
+      "sha256": "dedb0d22272fed33d046b37cf64cba19627017b739dbba4cf69b19e438d16577",
+      "embedded": false
+    },
+    {
+      "name": "lang-en-sharh",
+      "file": "lang-en-sharh-v1.sqlite.gz",
+      "gzBytes": 972503,
+      "sha256": "ff8829ecd57175c1dd53586e865a215d71c1672974ff3652fcf4673b11f3e2d0",
+      "embedded": false
+    },
+    {
+      "name": "ar-sharh",
+      "file": "ar-sharh-v1.sqlite.gz",
+      "gzBytes": 1863161,
+      "sha256": "07367f339f7f9385d437780ba9adf8e7917d7bdc4ec0623ec7b63bc52c7f9074",
+      "embedded": false
+    },
+    {
+      "name": "full",
+      "file": "full-v1.sqlite.gz",
+      "gzBytes": 17094861,
+      "sha256": "095a3adce7b027d5ed7d65a6a28be23ee595720211c7157cbd2a9228e760af77",
+      "embedded": false
+    }
+  ]
+}

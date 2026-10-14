@@ -1,0 +1,8 @@
+{
+  "name": "@hlog/embed-tool",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.1"
+  }
+}

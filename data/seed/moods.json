@@ -1,0 +1,630 @@
+{
+  "_note": "แก้ได้ทั้งไฟล์ (2026-10-14): ชื่อ/ไอคอน/ข้อความปลอบใจ (comfort_*) เป็นร่างของ Claude · keywords_* ใช้หาผู้สมัคร · claude_suggested = บทที่ Claude อ่านแล้วคัดให้ (ยังไม่ผ่านเจ้าของ) · บทที่เจ้าของติ๊กใน data/review/moods.md มีลำดับสูงสุด · icons: ห้ามรูปมือ/ท่าทางคน/ร่างกาย (D-026) มี test ตรวจ · intents = เจตนาของหะดีษที่ส่ง (queries ภาษาอังกฤษให้โมเดลความหมายจัดอันดับ) แก้ได้ · vetted = บทที่ Claude อ่านเอง (จากผู้สมัครของโมเดล) แล้วเห็นว่าเหมาะ · ระบบส่งเฉพาะ owner/seed/vetted — บทที่โมเดลหามาอย่างเดียวไม่ถูกส่ง (D-027)",
+  "moods": [
+    {
+      "slug": "angry",
+      "emoji": "😤",
+      "en": "Angry",
+      "th": "โกรธ / หงุดหงิด",
+      "comfort_th": "ความโกรธมาแล้วก็ไป ลองหายใจลึกๆ แล้วค่อยๆ อ่าน",
+      "comfort_en": "Anger comes and goes. Take a deep breath and read slowly.",
+      "keywords_title": "\\b(anger|angry|controls? himself|gentle|forbear|pardon|harsh)",
+      "keywords_hint": "\\b(anger|patien|gentle|self-control|forgiv)",
+      "topics": [
+        282,
+        287
+      ],
+      "claude_suggested": [
+        10611600,
+        10611400,
+        20659800,
+        20660100,
+        40201600
+      ],
+      "intents": [
+        {
+          "id": "cool",
+          "label_th": "ทำให้ใจเย็น",
+          "queries": [
+            "words that help a person calm down, cool the heart, and let go of anger",
+            "controlling oneself in anger, gentleness and forbearance"
+          ],
+          "seeds": [
+            10611400,
+            10611600,
+            20659800,
+            40201600
+          ],
+          "vetted": [
+            10328200
+          ]
+        },
+        {
+          "id": "comfort",
+          "label_th": "ปลอบใจ",
+          "queries": [
+            "a gentle hadith that comforts someone who is hurting and reminds them that Allah is merciful and near"
+          ],
+          "seeds": [
+            20660100,
+            40201600
+          ],
+          "vetted": [
+            20505500,
+            20603000,
+            30494100
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sad",
+      "emoji": "😢",
+      "en": "Sad",
+      "th": "เสียใจ / เศร้า",
+      "comfort_th": "ไม่เป็นไรที่จะเสียใจ ความรู้สึกนี้ไม่ได้ไร้ค่า",
+      "comfort_en": "It's okay to feel sad. Your feelings matter.",
+      "keywords_title": "\\b(sorrow|sad|grie|weep|tears|calamit|afflict|loss|died|death of)",
+      "keywords_hint": "\\b(sorrow|grie|patien|calamit|reward)",
+      "topics": [
+        280,
+        302,
+        313
+      ],
+      "claude_suggested": [
+        10564100,
+        10564500,
+        20212600,
+        10634600
+      ],
+      "intents": [
+        {
+          "id": "comfort",
+          "label_th": "ปลอบใจ",
+          "queries": [
+            "a gentle hadith that comforts someone who is hurting and reminds them that Allah is merciful and near",
+            "Allah removes sins and raises ranks through hardship and sadness"
+          ],
+          "seeds": [
+            10564100,
+            10634600
+          ],
+          "vetted": [
+            10565200,
+            10575000,
+            40239900
+          ]
+        },
+        {
+          "id": "hope",
+          "label_th": "ให้ความหวัง",
+          "queries": [
+            "a hadith that gives hope in Allah's mercy and forgiveness and a chance to begin again"
+          ],
+          "seeds": [
+            20212600,
+            10564500
+          ],
+          "vetted": []
+        }
+      ]
+    },
+    {
+      "slug": "empty",
+      "emoji": "🌫️",
+      "en": "Empty",
+      "th": "ว่างเปล่า",
+      "comfort_th": "บางวันใจก็ว่าง ลองเติมด้วยถ้อยคำสั้นๆ นี้",
+      "comfort_en": "Some days feel empty. Let these words fill a little space.",
+      "keywords_title": "\\b(sweetness of faith|taste of faith|purpose|stranger|traveler|this world|remembrance|heart)",
+      "keywords_hint": "\\b(heart|remembrance|purpose|this world|faith)",
+      "topics": [
+        316,
+        322,
+        278
+      ],
+      "claude_suggested": [
+        96502000,
+        40214000,
+        40337500,
+        20654300
+      ],
+      "intents": [
+        {
+          "id": "peace",
+          "label_th": "เติมใจให้สงบ",
+          "queries": [
+            "a short calm hadith about contentment, good character and peace of the heart",
+            "remembrance of Allah gives life to the heart"
+          ],
+          "seeds": [
+            40337500,
+            20654300,
+            40214000
+          ],
+          "vetted": [
+            96654100,
+            40337500,
+            20082600,
+            96541100,
+            20684700
+          ]
+        },
+        {
+          "id": "guide",
+          "label_th": "ให้ทิศทาง",
+          "queries": [
+            "a hadith that gives direction and clarity to someone who feels lost, with simple practical advice"
+          ],
+          "seeds": [
+            96502000,
+            40214000
+          ],
+          "vetted": [
+            40251600,
+            60416400
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lost",
+      "emoji": "🧭",
+      "en": "Lost",
+      "th": "เคว้งคว้าง / หลงทาง",
+      "comfort_th": "ไม่ต้องรู้ทุกคำตอบวันนี้ ก้าวเล็กๆ ก็พอ",
+      "comfort_en": "You don't need every answer today. A small step is enough.",
+      "keywords_title": "\\b(guid|straight path|hold fast|advise me|counsel|right course|steadfast|istikh)",
+      "keywords_hint": "\\b(guid|steadfast|consult|istikh)",
+      "topics": [
+        313,
+        270
+      ],
+      "claude_suggested": [
+        10116600,
+        20711700,
+        20690400,
+        20691100,
+        96501800
+      ],
+      "intents": [
+        {
+          "id": "guide",
+          "label_th": "ให้ทิศทาง",
+          "queries": [
+            "a hadith that gives direction and clarity to someone who feels lost, with simple practical advice",
+            "asking Allah for guidance and staying on the straight path"
+          ],
+          "seeds": [
+            10116600,
+            20690400,
+            20691100,
+            96501800
+          ],
+          "vetted": [
+            96504900,
+            10006900,
+            96652400,
+            40214000
+          ]
+        },
+        {
+          "id": "rise",
+          "label_th": "ให้ก้าวต่อ",
+          "queries": [
+            "a hadith that encourages a person to stand up, keep striving and not give up"
+          ],
+          "seeds": [
+            20711700
+          ],
+          "vetted": [
+            20722900,
+            10003900
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lonely",
+      "emoji": "🌙",
+      "en": "Lonely",
+      "th": "ตัวคนเดียว / เหงา",
+      "comfort_th": "คุณไม่ได้อยู่ลำพังอย่างที่รู้สึก",
+      "comfort_en": "You're not as alone as it feels.",
+      "keywords_title": "\\b(alone|lonel|stranger|shade|love (each other|one another|his brother)|for the sake of Allah|brother|companion)",
+      "keywords_hint": "\\b(brotherhood|love for the sake|companionship|mercy)",
+      "topics": [
+        282,
+        274
+      ],
+      "claude_suggested": [
+        30512400,
+        10001300,
+        10142300,
+        96617900,
+        20669000,
+        20037200
+      ],
+      "intents": [
+        {
+          "id": "belong",
+          "label_th": "ไม่ได้อยู่คนเดียว",
+          "queries": [
+            "a hadith about kindness, brotherhood and being cared for, so that a person does not feel alone",
+            "Allah is always with the believer"
+          ],
+          "seeds": [
+            30512400,
+            10001300,
+            10142300,
+            96617900
+          ],
+          "vetted": []
+        },
+        {
+          "id": "comfort",
+          "label_th": "ปลอบใจ",
+          "queries": [
+            "a gentle hadith that comforts someone who is hurting and reminds them that Allah is merciful and near"
+          ],
+          "seeds": [
+            20669000,
+            20037200,
+            10001300
+          ],
+          "vetted": [
+            20660100,
+            40214000,
+            20505500
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "struggling",
+      "emoji": "⛰️",
+      "en": "Struggling",
+      "th": "เหนื่อย / ลำบาก",
+      "comfort_th": "ความลำบากไม่ได้อยู่ตลอดไป พักหายใจสักครู่",
+      "comfort_en": "Hard times don't last forever. Pause and breathe.",
+      "keywords_title": "\\b(hardship|fatigue|ease|tested|trial|patien|distress|relieves?)",
+      "keywords_hint": "\\b(hardship|ease|patien|trial|test)",
+      "topics": [
+        314,
+        307,
+        308
+      ],
+      "claude_suggested": [
+        10003900,
+        10634600,
+        40239900,
+        10564100
+      ],
+      "intents": [
+        {
+          "id": "comfort",
+          "label_th": "ปลอบใจ",
+          "queries": [
+            "a gentle hadith that comforts someone who is hurting and reminds them that Allah is merciful and near",
+            "after hardship comes ease"
+          ],
+          "seeds": [
+            10634600,
+            40239900,
+            10564100
+          ],
+          "vetted": []
+        },
+        {
+          "id": "rise",
+          "label_th": "ให้สู้ต่อ",
+          "queries": [
+            "a hadith that encourages a person to stand up, keep striving and not give up",
+            "patience and perseverance through hardship"
+          ],
+          "seeds": [
+            10003900,
+            10564100
+          ],
+          "vetted": [
+            20183300,
+            40214000
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "anxious",
+      "emoji": "😟",
+      "en": "Anxious",
+      "th": "กังวล / กลัว",
+      "comfort_th": "วางสิ่งที่ควบคุมไม่ได้ลงสักครู่",
+      "comfort_en": "Set down what you can't control, just for a moment.",
+      "keywords_title": "\\b(worr|anxi|afraid|fear not|trust(ed)? in Allah|rel(y|ied) on Allah|provision|tawakkul|calamity)",
+      "keywords_hint": "\\b(trust|reliance|tawakkul|worry|anxiety)",
+      "topics": [
+        314,
+        307
+      ],
+      "claude_suggested": [
+        60416400,
+        20212600,
+        10634600
+      ],
+      "intents": [
+        {
+          "id": "trust",
+          "label_th": "วางใจในอัลลอฮ์",
+          "queries": [
+            "a hadith about trusting Allah and putting worries in His hands",
+            "relying on Allah for provision and protection"
+          ],
+          "seeds": [
+            60416400,
+            20212600
+          ],
+          "vetted": [
+            40351400
+          ]
+        },
+        {
+          "id": "peace",
+          "label_th": "ให้ใจสงบ",
+          "queries": [
+            "a short calm hadith about contentment, good character and peace of the heart"
+          ],
+          "seeds": [
+            10634600
+          ],
+          "vetted": [
+            40214000,
+            40338300,
+            20082600,
+            10640600
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "discouraged",
+      "emoji": "🥀",
+      "en": "Discouraged",
+      "th": "ท้อ / หมดกำลังใจ",
+      "comfort_th": "ความพยายามเล็กๆ ที่ทำสม่ำเสมอมีค่ามาก",
+      "comfort_en": "Small, steady efforts matter a lot.",
+      "keywords_title": "\\b(despair|hope|strong believer|consistent|small deeds|close to it|do not belittle|good deed)",
+      "keywords_hint": "\\b(hope|despair|consisten|good deeds|reward)",
+      "topics": [
+        277,
+        281
+      ],
+      "claude_suggested": [
+        20677400,
+        20669000,
+        20183300,
+        10299600,
+        10649100,
+        20711700
+      ],
+      "intents": [
+        {
+          "id": "comfort",
+          "label_th": "ปลอบใจ",
+          "queries": [
+            "a gentle hadith that comforts someone who is hurting and reminds them that Allah is merciful and near",
+            "small consistent good deeds are beloved to Allah"
+          ],
+          "seeds": [
+            20669000,
+            10299600,
+            10649100
+          ],
+          "vetted": [
+            20033800,
+            90534600,
+            40291000
+          ]
+        },
+        {
+          "id": "rise",
+          "label_th": "ปลุกให้ลุกขึ้นสู้",
+          "queries": [
+            "a hadith that encourages a person to stand up, keep striving and not give up",
+            "the strong believer keeps striving and asks Allah for help"
+          ],
+          "seeds": [
+            20677400,
+            20183300,
+            20711700
+          ],
+          "vetted": [
+            10006900
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "guilty",
+      "emoji": "😔",
+      "en": "Guilty",
+      "th": "รู้สึกผิด",
+      "comfort_th": "ทุกคนเคยพลาด และการเริ่มใหม่ยังทำได้เสมอ",
+      "comfort_en": "Everyone slips. Starting again is always possible.",
+      "keywords_title": "\\b(repent|forgiv|errs?|son of Adam|mercy|good deed (erases|wipes)|follow up a bad)",
+      "keywords_hint": "\\b(repentance|forgiveness|mercy)",
+      "topics": [
+        321
+      ],
+      "claude_suggested": [
+        20698900,
+        40354000,
+        20685900,
+        20698600,
+        40198700,
+        10630600,
+        10526900
+      ],
+      "intents": [
+        {
+          "id": "hope",
+          "label_th": "ให้ความหวัง",
+          "queries": [
+            "a hadith that gives hope in Allah's mercy and forgiveness and a chance to begin again",
+            "Allah accepts repentance and forgives sins"
+          ],
+          "seeds": [
+            20698900,
+            40354000,
+            20685900,
+            20698600,
+            10526900
+          ],
+          "vetted": [
+            90421600,
+            10481000
+          ]
+        },
+        {
+          "id": "rise",
+          "label_th": "เริ่มต้นใหม่",
+          "queries": [
+            "a hadith about turning back to Allah, repenting and following a bad deed with a good one"
+          ],
+          "seeds": [
+            40198700,
+            10630600,
+            20698600
+          ],
+          "vetted": [
+            20669000,
+            20033800
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "grateful",
+      "emoji": "☀️",
+      "en": "Grateful",
+      "th": "ขอบคุณ / มีความสุข",
+      "comfort_th": "ดีใจด้วย ลองเก็บความรู้สึกดีนี้ไว้",
+      "comfort_en": "Wonderful. Hold on to this good feeling.",
+      "keywords_title": "\\b(thank|grat(eful|itude)|shukr|praise|blessing|favou?r)",
+      "keywords_hint": "\\b(gratitude|thank|blessing)",
+      "topics": [
+        278,
+        301
+      ],
+      "claude_suggested": [
+        20743000,
+        10641200,
+        30152200,
+        20693200,
+        40338300
+      ],
+      "intents": [
+        {
+          "id": "thank",
+          "label_th": "ขอบคุณ",
+          "queries": [
+            "a hadith about gratitude, praise and appreciating blessings"
+          ],
+          "seeds": [
+            20743000,
+            30152200,
+            20693200,
+            40338300
+          ],
+          "vetted": [
+            20684700,
+            10640500,
+            30481100,
+            20560100,
+            30402300,
+            10640600
+          ]
+        },
+        {
+          "id": "peace",
+          "label_th": "เก็บความสุขไว้",
+          "queries": [
+            "a short calm hadith about contentment, good character and peace of the heart"
+          ],
+          "seeds": [
+            20743000,
+            40251800
+          ],
+          "vetted": [
+            10637100
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "calm",
+      "emoji": "🌿",
+      "en": "Calm",
+      "th": "สงบ / อยากได้ข้อคิด",
+      "comfort_th": "ข้อคิดสั้นๆ สำหรับวันนี้",
+      "comfort_en": "A short reflection for today.",
+      "keywords_title": "\\b(tranquil|content|leave what you doubt|self-sufficien|simple|good character|best of you)",
+      "keywords_hint": "\\b(contentment|character|tranquil)",
+      "topics": [
+        282,
+        316
+      ],
+      "claude_suggested": [
+        40251800,
+        20242600,
+        10355900,
+        20651600,
+        40337700
+      ],
+      "intents": [
+        {
+          "id": "peace",
+          "label_th": "ข้อคิดสงบ",
+          "queries": [
+            "a short calm hadith about contentment, good character and peace of the heart",
+            "contentment and good character"
+          ],
+          "seeds": [
+            40251800,
+            20242600,
+            20651600
+          ],
+          "vetted": [
+            96654000,
+            10207600,
+            20659200,
+            10637100,
+            20660100
+          ]
+        },
+        {
+          "id": "guide",
+          "label_th": "ข้อคิดนำทาง",
+          "queries": [
+            "a hadith that gives direction and clarity to someone who feels lost, with simple practical advice"
+          ],
+          "seeds": [
+            10355900,
+            40337700
+          ],
+          "vetted": [
+            10007900,
+            40337500
+          ]
+        }
+      ]
+    }
+  ],
+  "never_serve": {
+    "_note": "บทที่ห้ามส่งให้ผู้ใช้ที่เลือกอารมณ์ ไม่ว่าโมเดลหรือใครจะคัดมา (ความปลอดภัย) — เพิ่มได้",
+    "ids": [
+      10346300,
+      20751100
+    ],
+    "keywords_en": "\\b(suicide|kill(s|ed|ing)? (him|her)self|took a knife|cut (his|her) (hand|wrist)|Hell ?fire|torment|punish(ed|ment)|curse[ds]?)\\b"
+  }
+}

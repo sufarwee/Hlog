@@ -1,0 +1,149 @@
+{
+  "_note": "ทะเบียนแหล่งข้อมูล: บันทึก 'ที่มา' เป็นหนังสือ/เว็บไซต์ (ไม่ต้องระบุชื่อบุคคล ตามที่เจ้าของผ่อนผัน D-031) · status: in_use=ใช้อยู่ · pending_permission=รอใบอนุญาต · candidate=รอเจ้าของอนุมัติ · rejected=ไม่ใช้ · license_ok: ลิขสิทธิ์ชัดพอจะใช้ในแอปที่ปล่อยจริงหรือไม่",
+  "updated": "2026-10-14",
+  "sources": [
+    {
+      "id": "fawazahmed0",
+      "origin_type": "dataset",
+      "origin": "github.com/fawazahmed0/hadith-api (อาหรับ+เลข+เกรด)",
+      "covers": "6 เล่ม 34,153 บท",
+      "langs": [
+        "ar"
+      ],
+      "status": "in_use",
+      "license_ok": true,
+      "note": "ไม่ใช้คำแปลอังกฤษของชุดนี้"
+    },
+    {
+      "id": "hadeethenc",
+      "origin_type": "website",
+      "origin": "hadeethenc.com (ตระกูล IslamHouse)",
+      "url": "https://hadeethenc.com",
+      "covers": "3,574 บท",
+      "langs": [
+        "ar",
+        "en",
+        "th",
+        "vi",
+        "zh",
+        "ja",
+        "ms"
+      ],
+      "status": "in_use",
+      "license_ok": true,
+      "note": "ห้ามแก้ข้อความ, ต้องอ้างแหล่ง/เวอร์ชัน, ห้ามโฆษณาติดหะดีษ"
+    },
+    {
+      "id": "th-sahih-9vol",
+      "origin_type": "book",
+      "origin": "หนังสือ 'หะดีษ ซอเฮี๊ยะฮ์ เล่ม 1-9' (2,966 หน้า) ฉบับ Word ของเจ้าของ",
+      "covers": "3,223 หน่วย อ้าง บุคอรี/มุสลิม/อะบูดาวูด/ติรมิซี/นะซาอี",
+      "langs": [
+        "th"
+      ],
+      "has_hadith_no": false,
+      "status": "pending_permission",
+      "license_ok": false,
+      "note": "ไม่มีเลข/อาหรับ · แสดงแบบมีที่มา 'รายงานโดย…' ไม่ใส่เลข · ข้อมูลแยกแล้วที่ RAGDATA/hadith-dataset/thai-books/units.json"
+    },
+    {
+      "id": "islamhouse-nawawi40-th",
+      "origin_type": "book",
+      "origin": "IslamHouse #292014 '40 หะดีษอิมามอัน-นะวะวีย์' (DOC/PDF)",
+      "url": "https://islamhouse.com",
+      "langs": [
+        "th"
+      ],
+      "has_hadith_no": true,
+      "status": "in_use",
+      "license_ok": true,
+      "note": "นำเข้าแล้ว 32/42 บท (จับคู่ด้วยอาหรับ) · ที่มาแสดง \"40 หะดีษอัน-นะวะวีย์ ลำดับที่ N\" · รายงาน data/import-nawawi40.md"
+    },
+    {
+      "id": "islamhouse-th-misc",
+      "origin_type": "book",
+      "origin": "IslamHouse ชุด 40 หะดีษ (คุณงามความดี #717254, ครอบครัว #202892, เราะมะฎอน #2170), หิศนุลมุสลิม #2791322, ซิกิรเช้าเย็น #47743",
+      "langs": [
+        "th"
+      ],
+      "status": "candidate",
+      "license_ok": true,
+      "note": "รวม ~200 บท"
+    },
+    {
+      "id": "sunnah-com",
+      "origin_type": "website",
+      "origin": "sunnah.com (ต้องมี API key)",
+      "url": "https://sunnah.com",
+      "langs": [
+        "ar",
+        "en"
+      ],
+      "status": "pending_permission",
+      "license_ok": false,
+      "note": "รอ key จาก GitHub issue sunnah-com/api"
+    },
+    {
+      "id": "ahmedbaset-hadith-json",
+      "origin_type": "dataset",
+      "origin": "github.com/AhmedBaset/hadith-json (ขูดจาก sunnah.com)",
+      "langs": [
+        "ar",
+        "en"
+      ],
+      "status": "in_use",
+      "license_ok": false,
+      "note": "เจ้าของอนุมัติ 2026-10-14 (รับความเสี่ยงลิขสิทธิ์): นำเข้าอังกฤษ 25,529 บทเป็นแหล่ง sunnah-com-en · ที่มา = sunnah.com · จับคู่ด้วยข้อความอาหรับ (เลขในไฟล์ไม่ใช่เลขมาตรฐาน) · ถอดทั้งชุด: bun scripts/import-sunnah-english.ts --remove"
+    },
+    {
+      "id": "haseebarshad17",
+      "origin_type": "dataset",
+      "origin": "github.com/haseebarshad17/quran-hadith-json (อิง fawazahmed0)",
+      "status": "rejected",
+      "license_ok": false,
+      "note": "ซ้ำกับที่ใช้อยู่ ไม่มี license"
+    },
+    {
+      "id": "ummahapi",
+      "origin_type": "api",
+      "origin": "ummahapi.com/hadith-api (ไม่ระบุที่มาคำแปลอังกฤษ)",
+      "langs": [
+        "ar",
+        "en"
+      ],
+      "status": "rejected",
+      "license_ok": false,
+      "note": "ไม่ระบุว่าคำแปลมาจากหนังสือ/เว็บใด → ผ่านเกณฑ์ 'รู้ที่มา' ไม่ได้ · ใช้ตรวจเทียบเลขอย่างเดียว"
+    },
+    {
+      "id": "hadithapi-com",
+      "origin_type": "api",
+      "origin": "hadithapi.com",
+      "status": "rejected",
+      "license_ok": false,
+      "note": "เคยตรวจแล้ว ไม่แนะนำ"
+    },
+    {
+      "id": "dorar-net",
+      "origin_type": "website",
+      "origin": "dorar.net (สารานุกรมหะดีษ ซาอุฯ: เกรด+อรรถาธิบายอาหรับ)",
+      "langs": [
+        "ar"
+      ],
+      "status": "candidate",
+      "license_ok": false,
+      "note": "ยังไม่พบเงื่อนไขการใช้ข้อมูล · ต้องถามก่อน ไม่ดึงเอง"
+    },
+    {
+      "id": "openiti",
+      "origin_type": "dataset",
+      "origin": "OpenITI / kitab-project.org (คลังข้อความอาหรับโบราณ)",
+      "langs": [
+        "ar"
+      ],
+      "status": "candidate",
+      "license_ok": false,
+      "note": "ใช้ฟรี แต่ license รายเล่ม ต้องตรวจ · ยังไม่ยืนยันว่ามีหนังสือ sharh เล่มไหน"
+    }
+  ]
+}
