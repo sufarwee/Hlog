@@ -1,7 +1,7 @@
 import { test, expect } from "bun:test";
-import { themeList, contrast } from "./theme";
+import { themeList, readerThemeList, contrast } from "./theme";
 
-for (const t of themeList) {
+for (const t of [...themeList, ...readerThemeList]) {
   test(`${t.id}: อ่านออก (WCAG AA)`, () => {
     expect(contrast(t.text, t.bg)).toBeGreaterThanOrEqual(7);          // เนื้อหาหลัก AAA
     expect(contrast(t.text, t.surface)).toBeGreaterThanOrEqual(7);

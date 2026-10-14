@@ -13,7 +13,7 @@ export function Snippet({ ar, text, arSize = 22, compact }: { ar: string; text?:
       {text ? (<>
         <NoticeBanner level="soft" compact />
         <T size={15} numberOfLines={open ? undefined : 3}>{text}</T>
-        {compact && <Pressable onPress={() => setOpen(!open)} hitSlop={8}><T size={13} weight="700" style={{ color: theme.accent }}>{open ? "ย่อ" : "อ่านต่อ"}</T></Pressable>}
+        {compact && <Pressable onPress={() => setOpen(!open)} hitSlop={12} accessibilityRole="button" accessibilityLabel={open ? "ย่อข้อความ" : "อ่านข้อความต่อ"}><T size={13} weight="700" style={{ color: theme.accent }}>{open ? "ย่อ" : "อ่านต่อ"}</T></Pressable>}
       </>) : null}
     </Surface>
   );

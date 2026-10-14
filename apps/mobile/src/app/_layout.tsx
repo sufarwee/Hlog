@@ -16,7 +16,7 @@ function Inner() {
   return (
     <>
       <StatusBar style={theme.mode === "dark" ? "light" : "dark"} />
-      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: "transparent" }, animation: "fade" }} />
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: "transparent" } }} />
     </>
   );
 }

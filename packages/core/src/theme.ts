@@ -7,8 +7,10 @@ export type ThemeId = "warm" | "emerald" | "glass" | "glassDark";
 /** ธีมเก่า (v1) → ธีมใหม่ เพื่อค่าที่ผู้ใช้เคยเลือกไว้ไม่พัง */
 export const LEGACY_THEME: Record<string, ThemeId> = { paper: "warm", mint: "warm", sand: "warm", night: "emerald", forest: "emerald", ink: "emerald" };
 
+export type ReaderThemeId = "bright" | "sepia" | "dim";
+
 export interface Theme {
-  id: ThemeId;
+  id: ThemeId | ReaderThemeId;
   name: { th: string; en: string };
   mode: "light" | "dark";
   bg: string;        // 60
@@ -51,6 +53,23 @@ export const themes: Record<ThemeId, Theme> = {
     notice: "#FF8A80", onNotice: "#2B0A07", bgGradient: ["#1F4339", "#14100C"],
     glass: { tint: "dark", intensity: 40, overlay: "rgba(24,38,34,0.45)", border: "rgba(255,255,255,0.14)" }, ornament: "#D6B26E" },
 };
+
+/** โหมดอ่าน (ใช้เฉพาะหน้าอ่านหะดีษ/หนังสือ — ไม่ใช่ธีมของทั้งแอป) · ทุกตัวผ่านเทสต์ contrast เหมือนธีมหลัก */
+export const readerThemes: Record<ReaderThemeId, Theme> = {
+  bright: { id: "bright", name: { th: "สว่าง", en: "Bright" }, mode: "light",
+    bg: "#FFFFFF", surface: "#F3F3F0", accent: "#1E5B47", onAccent: "#FFFFFF",
+    text: "#111111", textMuted: "#55554F", line: "#E2E2DC", ok: "#1E5B47", warn: "#7A4A00",
+    notice: "#9B1C14", onNotice: "#FFFFFF", ornament: "#A57C2E" },
+  sepia: { id: "sepia", name: { th: "ซีเปีย", en: "Sepia" }, mode: "light",
+    bg: "#F2E8D0", surface: "#FAF3E1", accent: "#1E5B47", onAccent: "#FFFFFF",
+    text: "#33291A", textMuted: "#64553A", line: "#DDCFAE", ok: "#1E5B47", warn: "#7A4A00",
+    notice: "#9B1C14", onNotice: "#FFFFFF", ornament: "#9C7425" },
+  dim: { id: "dim", name: { th: "หรี่แสง", en: "Dim" }, mode: "dark",
+    bg: "#25231E", surface: "#2F2C26", accent: "#9ED8B5", onAccent: "#10241B",
+    text: "#E8E1D0", textMuted: "#B5AD9A", line: "#433F36", ok: "#9ED8B5", warn: "#F0C25A",
+    notice: "#FF8A80", onNotice: "#2B0A07", ornament: "#D6B26E" },
+};
+export const readerThemeList = Object.values(readerThemes);
 
 export const defaultTheme: ThemeId = "warm";
 export const themeList = Object.values(themes);

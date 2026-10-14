@@ -14,6 +14,10 @@ export interface GradeView { graderId: string; who: PersonName; grade: string; g
 /** ที่มาของข้อมูลแต่ละชั้น (อาหรับ/อังกฤษ/ภาษาท้องถิ่น) — มาจากตาราง sources เสมอ ไม่เขียนตายตัวใน UI (D-031) */
 export interface SourceRef { id: string; name: string; url: string; version: string | null; attribution: string }
 
+export interface BookInfo { id: string; nameAr: string; nameTh: string; nameEn: string; total: number; present: number }
+export interface SectionInfo { bookNo: number; nameEn: string; total: number; present: number }
+export interface HadithRow { id: number; hadithNo: string | null; grade: string | null; ar: string }
+
 export interface HadithView {
   id: number;
   collection: string;
@@ -83,6 +87,27 @@ export function createRepo(q: Query, opts: { lang: string; location: LangLocatio
       explanation: ex ? { text: ex.text, hints: safeJson(ex.hints), scholar: ex.scholar, work: ex.work, refPage: ex.ref_page } : null,
       topics: topics.map((t) => ({ id: t.id, name: t.name })),
     };
+  }
+
+  /** รายการคัมภีร์ (6 เล่มหลัก) พร้อมจำนวนทั้งหมดและจำนวนที่มีในเครื่อง — ใช้หน้า "อ่านตามเล่ม" */
+  async function books(): Promise<BookInfo[]> {
+    return (await q(`select c.id, c.name_ar, c.name_th, c.name_en,
+        (select coalesce(sum(total),0) from book_sections s where s.collection = c.id) total,
+        (select count(*) from hadiths h where h.collection = c.id) present
+      from collections c where c.id <> 'hadeethenc' order by c.sort`)).map((r) => ({ id: r.id, nameAr: r.name_ar, nameTh: r.name_th, nameEn: r.name_en, total: r.total, present: r.present }));
+  }
+  /** เล่มย่อยของคัมภีร์ (เลขเล่ม + ชื่ออังกฤษตามต้นฉบับ — ไม่มีชื่อไทย ห้ามแต่งเอง) */
+  async function sections(collection: string): Promise<SectionInfo[]> {
+    return (await q(`select s.book_no, s.name_en, s.total,
+        (select count(*) from hadiths h where h.collection = s.collection and h.book_no = s.book_no) present
+      from book_sections s where s.collection = ? order by (s.book_no = 0), s.book_no`, [collection]))
+      .map((r) => ({ bookNo: r.book_no, nameEn: r.name_en, total: r.total, present: r.present }));
+  }
+  /** หะดีษในเล่มย่อย เรียงตามเลข — ar = ท้ายข้อความ (ส่วนตัวบท ไม่ใช่สายรายงาน) ย่อสำหรับรายการ */
+  async function sectionHadith(collection: string, bookNo: number, limit = 30, offset = 0): Promise<HadithRow[]> {
+    return (await q(`select id, hadith_no, grade, substr(text_ar, -140) ar from hadiths where collection = ? and book_no = ?
+      order by cast(hadith_no as real), hadith_no limit ? offset ?`, [collection, bookNo, limit, offset]))
+      .map((r) => ({ id: r.id, hadithNo: r.hadith_no, grade: r.grade, ar: r.ar }));
   }
 
   /** หะดีษประจำวัน: ทุกคนที่ใช้ภาษาเดียวกันได้บทเดียวกันในวันเดียวกัน (แชร์แล้วตรงกัน) */
@@ -187,7 +212,7 @@ export function createRepo(q: Query, opts: { lang: string; location: LangLocatio
       .map((r) => ({ id: r.id, key: r.image_key, titleTh: r.title_th, titleEn: r.title_en, grid: r.grid, hadithId: r.hadith_id }));
   }
 
-  return { getHadith, motto, random, moods, byMood, pickForMood, quizPool, puzzles, lang: localLang };
+  return { books, sections, sectionHadith, getHadith, motto, random, moods, byMood, pickForMood, quizPool, puzzles, lang: localLang };
 }
 
 function safeJson(s: string | null): string[] { try { const v = JSON.parse(s ?? "[]"); return Array.isArray(v) ? v : []; } catch { return []; } }

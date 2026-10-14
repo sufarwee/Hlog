@@ -2,7 +2,8 @@
 import React, { useCallback, useEffect, useState } from "react";
 import { Pressable, ScrollView, View } from "react-native";
 import type { MoodPick } from "@hlog/core";
-import { Button, PageTitle, Screen, Surface, T, TAB_SPACE } from "@/components/ui";
+import { useRouter } from "expo-router";
+import { Button, DecoIcon, PageTitle, Screen, Surface, T, TAB_SPACE } from "@/components/ui";
 import { kvGet, kvSet } from "@/lib/kv";
 import { HadithCard } from "@/components/hadith/HadithCard";
 import { useRepo } from "@/data/HadithProvider";
@@ -14,6 +15,7 @@ const thaiDate = () => new Date().toLocaleDateString("th-TH", { weekday: "long",
 
 export default function Read() {
   const { repo } = useRepo();
+  const router = useRouter();
   const { setup } = useApp();
   const { theme } = useTheme();
   const [motto, setMotto] = useState<number | null>(null);
@@ -45,7 +47,17 @@ export default function Read() {
     <Screen>
       <ScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingTop: 8, paddingBottom: TAB_SPACE, gap: 22 }}>
         <PageTitle title="อ่าน" subtitle={thaiDate()} />
-        {motto !== null && <HadithCard id={motto} label="หะดีษประจำวัน" hero />}
+        {motto !== null && (<View style={{ gap: 10 }}><T size={19} weight="700" accessibilityRole="header">หะดีษประจำวัน</T><HadithCard id={motto} hero /></View>)}
+
+        <Pressable onPress={() => router.push("/browse")} accessibilityRole="button" accessibilityLabel="อ่านตามเล่ม บุคอรี มุสลิม และอีก 4 คัมภีร์">
+          {({ pressed }) => (
+            <Surface style={{ padding: 16, flexDirection: "row", alignItems: "center", gap: 14, opacity: pressed ? 0.85 : 1 }}>
+              <View style={{ width: 48, height: 48, borderRadius: 14, backgroundColor: theme.accent + "1F", alignItems: "center", justifyContent: "center" }}><DecoIcon name="library-outline" size={24} color={theme.accent} /></View>
+              <View style={{ flex: 1 }}><T weight="700">อ่านตามเล่ม</T><T size={14} muted>บุคอรี มุสลิม และอีก 4 คัมภีร์ แยกตามเล่มย่อย</T></View>
+              <DecoIcon name="chevron-forward" size={20} color={theme.textMuted} />
+            </Surface>
+          )}
+        </Pressable>
 
         {setup.openMode === "mood" && (
           <View style={{ gap: 12 }}>

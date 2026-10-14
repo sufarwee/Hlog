@@ -34,6 +34,14 @@ export const graders = sqliteTable("graders", {
   nameTh: text("name_th").notNull(), nameEn: text("name_en").notNull(), nameAr: text("name_ar"),
 });
 
+/** เล่มย่อย (book) ของแต่ละคัมภีร์ — เลขเล่ม + ชื่ออังกฤษตามต้นฉบับ (fawazahmed0) · ยังไม่มีชื่อไทย (ห้ามแต่งเอง) */
+export const bookSections = sqliteTable("book_sections", {
+  collection: text("collection").notNull().references(() => collections.id),
+  bookNo: integer("book_no").notNull(),
+  nameEn: text("name_en").notNull(),
+  total: integer("total").notNull(),           // จำนวนหะดีษของเล่มย่อยนี้ในแหล่งข้อมูล
+}, (t) => [primaryKey({ columns: [t.collection, t.bookNo] })]);
+
 export const hadiths = sqliteTable("hadiths", {
   id: integer("id").primaryKey(),              // คงที่ข้าม bundle — ห้าม reassign (คำนวณจาก collection + เลข)
   collection: text("collection").notNull().references(() => collections.id),

@@ -1,11 +1,11 @@
 // หน้าอ่านหะดีษ v2 (docs/design/ui-v2-brief.md, D-017/D-033): กรอบหัวคัมภีร์ · อาหรับตัวใหญ่บล็อกของตัวเอง + วงเลข · อังกฤษแตะคำได้ · คำแปลท้องถิ่นใต้แถบเตือน
 import React, { useState } from "react";
 import { Linking, Pressable, StyleSheet, useWindowDimensions, View } from "react-native";
-import { Ionicons } from "@expo/vector-icons";
 import type { HadithView, SourceRef } from "@hlog/core";
 import { epochDay } from "@hlog/core";
-import { Ar, Button, Card, NoticeBanner, Pill, Surface, T } from "@/components/ui";
-import { Medallion, TitleFrame } from "@/components/ornament";
+import { Ar, Button, Card, DecoIcon, NoticeBanner, Pill, Surface, T } from "@/components/ui";
+import { CollectionHeader, Medallion } from "@/components/ornament";
+import { SpeakButton } from "./SpeakButton";
 import { GradeBadge } from "./GradeBadge";
 import { GradeList } from "./GradeList";
 import { SelectableText } from "./SelectableText";
@@ -18,7 +18,7 @@ const LANG_NAME: Record<string, string> = { th: "ไทย", vi: "เวีย�
 function Section({ label, right }: { label: string; right?: React.ReactNode }) {
   return (
     <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center" }}>
-      <T size={12} muted weight="700" style={{ letterSpacing: 1.2 }}>{label}</T>{right}
+      <T size={15} weight="700" accessibilityRole="header">{label}</T>{right}
     </View>
   );
 }
@@ -44,20 +44,21 @@ export function HadithReader({ h, langAvailable, wantLang }: { h: HadithView; la
       <Ar size={30}>{h.matnAr ?? h.textAr}</Ar>
       <View style={{ flexDirection: "row", alignItems: "center", gap: 10 }}>
         <Medallion n={h.hadithNo ?? "•"} />
-        {h.matnAr ? <T size={12} muted style={{ flex: 1 }}>ตัวบท · สายรายงานเต็มอยู่ด้านล่าง</T> : null}
+        <T size={12} muted style={{ flex: 1 }}>{h.matnAr ? "ตัวบท · สายรายงานเต็มอยู่ด้านล่าง" : ""}</T>
+        <SpeakButton text={h.matnAr ?? h.textAr} lang="ar" langName="อาหรับ" label="ตัวบทภาษาอาหรับ" />
       </View>
     </View>
   );
   const en = h.en && !hideEn && (
     <View style={{ flex: wide ? 1 : undefined, gap: 8 }}>
-      <Section label="ENGLISH" right={<Pressable onPress={() => toggleEn(true)} hitSlop={10} accessibilityRole="button" accessibilityLabel="ซ่อนภาษาอังกฤษ"><Ionicons name="eye-off-outline" size={20} color={theme.textMuted} /></Pressable>} />
+      <Section label="English" right={<View style={{ flexDirection: "row", alignItems: "center" }}><SpeakButton text={h.en.text} lang="en" langName="อังกฤษ" label="คำแปลภาษาอังกฤษ" /><Pressable onPress={() => toggleEn(true)} hitSlop={10} accessibilityRole="button" accessibilityLabel="ซ่อนภาษาอังกฤษ" style={{ minWidth: 44, minHeight: 44, alignItems: "center", justifyContent: "center" }}><DecoIcon name="eye-off-outline" size={20} color={theme.textMuted} /></Pressable></View>} />
       <SelectableText text={h.en.text} lang="en" hadithId={h.id} />
     </View>
   );
 
   return (
     <View style={{ gap: 18 }}>
-      <TitleFrame ar={h.collectionName.ar} th={h.collectionName.th} />
+      <CollectionHeader ar={h.collectionName.ar} th={h.collectionName.th} />
 
       <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
         <Pill icon="book-outline">{h.hadithNo ? `หะดีษที่ ${h.hadithNo}` : h.refLabel}</Pill>
@@ -79,7 +80,7 @@ export function HadithReader({ h, langAvailable, wantLang }: { h: HadithView; la
       <NoticeBanner level={h.local?.disclaimerLevel ?? "soft"} />
       {h.local ? (
         <View style={{ gap: 8 }}>
-          <Section label={`คำแปลภาษา${LANG_NAME[h.local.lang] ?? h.local.lang}`} />
+          <Section label={`คำแปลภาษา${LANG_NAME[h.local.lang] ?? h.local.lang}`} right={<SpeakButton text={h.local.text} lang={h.local.lang} langName={LANG_NAME[h.local.lang] ?? h.local.lang} label="คำแปลของฉัน" />} />
           <T size={18} weight="500" selectable style={{ lineHeight: 30 }}>{h.local.text}</T>
           <T size={12} muted>ที่มา: {h.sources.local?.name ?? h.local.sourceName}{h.local.attribution ? ` · ${h.local.attribution}` : ""}{h.local.gradeText ? ` · ${h.local.gradeText}` : ""}</T>
         </View>
@@ -90,7 +91,7 @@ export function HadithReader({ h, langAvailable, wantLang }: { h: HadithView; la
       {h.explanation && (
         <Surface style={{ padding: 16, gap: 10 }}>
           <Pressable onPress={() => setShowEx(!showEx)} accessibilityRole="button" style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-            <T weight="700">คำอธิบายหะดีษ</T><Ionicons name={showEx ? "chevron-up" : "chevron-down"} size={20} color={theme.textMuted} />
+            <T weight="700">คำอธิบายหะดีษ</T><DecoIcon name={showEx ? "chevron-up" : "chevron-down"} size={20} color={theme.textMuted} />
           </Pressable>
           {showEx && (<>
             <T selectable style={{ lineHeight: 28 }}>{h.explanation.text}</T>
@@ -109,7 +110,7 @@ export function HadithReader({ h, langAvailable, wantLang }: { h: HadithView; la
       {h.matnAr && (
         <Surface style={{ padding: 16, gap: 10 }}>
           <Pressable onPress={() => setShowIsnad(!showIsnad)} accessibilityRole="button" style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-            <T weight="700">ข้อความอาหรับเต็ม (รวมสายรายงาน)</T><Ionicons name={showIsnad ? "chevron-up" : "chevron-down"} size={20} color={theme.textMuted} />
+            <T weight="700">ข้อความอาหรับเต็ม (รวมสายรายงาน)</T><DecoIcon name={showIsnad ? "chevron-up" : "chevron-down"} size={20} color={theme.textMuted} />
           </Pressable>
           {showIsnad && <Ar size={22}>{h.textAr}</Ar>}
         </Surface>
@@ -117,7 +118,7 @@ export function HadithReader({ h, langAvailable, wantLang }: { h: HadithView; la
 
       {/* ที่มาของข้อมูลแต่ละชั้น — อ่านจากตาราง sources (D-031) · แตะเพื่อเปิดต้นฉบับ */}
       <View style={{ gap: 6, paddingHorizontal: 4 }}>
-        <T size={12} muted weight="700" style={{ letterSpacing: 1.2 }}>ที่มาของข้อมูล</T>
+        <T size={13} muted weight="700">ที่มาของข้อมูล</T>
         {([
           ["ตัวบทอาหรับ เลข และเกรด", h.sources.ar],
           ...(h.en ? [["คำแปลอังกฤษ", h.sources.en]] : []),

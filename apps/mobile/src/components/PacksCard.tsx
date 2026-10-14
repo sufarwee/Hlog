@@ -2,11 +2,13 @@
 import React, { useCallback, useEffect, useState } from "react";
 import { View } from "react-native";
 import { useSQLiteContext } from "expo-sqlite";
-import { Button, Card, T } from "@/components/ui";
+import { Button, Card, DecoIcon, T } from "@/components/ui";
+import { useTheme } from "@/theme/ThemeProvider";
 import { getInstalled, installPack, PACKS, supported } from "@/lib/packs";
 
 export function PacksCard() {
   const db = useSQLiteContext();
+  const { theme } = useTheme();
   const [installed, setInstalled] = useState<string[]>([]);
   const [busyId, setBusyId] = useState<string | null>(null);
   const [progress, setProgress] = useState<{ pct: number; label: string } | null>(null);
@@ -31,7 +33,7 @@ export function PacksCard() {
         const blocked = !p.requires.every((r) => installed.includes(r));
         return (
           <View key={p.id} style={{ gap: 4 }}>
-            <T weight="600">{p.titleTh}{done ? "  ✓" : ""}</T>
+            <View style={{ flexDirection: "row", alignItems: "center", gap: 6 }}><T weight="600">{p.titleTh}</T>{done ? <DecoIcon name="checkmark-circle" size={18} color={theme.ok} /> : null}</View>
             <T size={13} muted>{p.descTh}</T>
             {!done && (
               <Button title={blocked ? `ต้องโหลด "${PACKS.find((x) => x.id === p.requires[0])?.titleTh}" ก่อน` : `ดาวน์โหลด (~${p.approxMB} MB)`}
@@ -42,7 +44,7 @@ export function PacksCard() {
           </View>
         );
       })}
-      {error && <T size={13} style={{ color: "#B3261E" }}>ไม่สำเร็จ: {error}</T>}
+      {error && <T size={13} style={{ color: theme.warn }}>ไม่สำเร็จ: {error}</T>}
     </Card>
   );
 }

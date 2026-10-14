@@ -1,8 +1,8 @@
 // ดาวน์โหลด + ติดตั้ง pack ข้อมูลเสริม (มือถือ) · ตรรกะรวมข้อมูลอยู่ @hlog/core/packs (ทดสอบกับ DB จริงแล้ว)
 // ⚠ ส่วนไฟล์/ATTACH เขียนตามเอกสาร Expo SDK 57 แต่ยังไม่ได้ทดสอบบนเครื่องจริง (ไม่มี emulator) — ถ้าพังจะแสดงข้อความผิดพลาดในการ์ด ไม่ทำลายข้อมูลเดิม
-import { File, Paths } from "expo-file-system";
+import { File, FileMode, Paths } from "expo-file-system";
 import * as SQLite from "expo-sqlite";
-import { gunzipSync } from "fflate";
+import { Gunzip } from "fflate";
 import { installable as installableCore, mergeAttachedPack, PACKS } from "@hlog/core";
 import { BUNDLE_URL } from "@/lib/config";
 import { kvGet, kvSet } from "@/lib/kv";
@@ -37,11 +37,20 @@ export async function installPack(db: SQLite.SQLiteDatabase, id: string, onProgr
   if (bytesGz.length !== entry.gzBytes) { gz.delete(); throw new Error("ไฟล์ที่ได้ไม่ครบ ลองใหม่อีกครั้ง"); }
 
   onProgress(72, "กำลังแตกไฟล์…");
-  const raw = gunzipSync(bytesGz); gz.delete();
   const dir = SQLite.defaultDatabaseDirectory.replace(/^file:\/\//, "").replace(/\/$/, "");
   const target = new File(`file://${dir}`, `pack-${id}.db`);
   if (target.exists) target.delete();
-  target.create(); target.write(raw);
+  target.create();
+  // แตกไฟล์เป็นช่วงแล้วเขียนต่อท้ายทีละก้อน (ไม่ถือไฟล์ที่แตกแล้วทั้งก้อนในหน่วยความจำ) และคืนเธรดให้ UI ทุกก้อน — เดิม gunzipSync ทำให้หน้าจอค้าง (audit P1)
+  const handle = target.open(FileMode.Append);
+  try {
+    const gun = new Gunzip((chunk) => handle.writeBytes(chunk));
+    const STEP = 256 * 1024;
+    for (let i = 0; i < bytesGz.length; i += STEP) {
+      gun.push(bytesGz.subarray(i, i + STEP), i + STEP >= bytesGz.length);
+      if ((i / STEP) % 4 === 0) { onProgress(72 + Math.round((i / bytesGz.length) * 8), "กำลังแตกไฟล์…"); await new Promise<void>((r) => setTimeout(r, 0)); }
+    }
+  } finally { handle.close(); gz.delete(); }
 
   try {
     onProgress(80, "กำลังรวมข้อมูล…");

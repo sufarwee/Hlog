@@ -67,9 +67,7 @@ export default function Puzzle() {
   return (
     <Screen>
       <ScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: 48, gap: 16 }}>
-        <View style={{ marginHorizontal: -0 }}>
-          {cur ? <HeaderBarBack title={cur.titleTh} onBack={() => setCur(null)} /> : <HeaderBar title="ต่อภาพกิจกรรม" />}
-        </View>
+        {cur ? <HeaderBar title={cur.titleTh} onBack={() => setCur(null)} /> : <HeaderBar title="ต่อภาพกิจกรรม" />}
         {!cur ? (
           <View style={{ gap: 14 }}>
             <T muted>แตะ 2 ช่องเพื่อสลับตำแหน่ง ต่อให้เป็นภาพเดียวกัน แล้วอ่านหะดีษสั้นๆ ของกิจกรรมนั้น</T>
@@ -135,15 +133,5 @@ export default function Puzzle() {
         )}
       </ScrollView>
     </Screen>
-  );
-}
-
-/** หัวจอระหว่างต่อภาพ: ปุ่มกลับไปหน้ารายการภาพ (ไม่ออกจากหน้าจอ) */
-function HeaderBarBack({ title, onBack }: { title: string; onBack: () => void }) {
-  return (
-    <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-      <View style={{ flex: 1 }}><HeaderBar title={title} /></View>
-      <Pressable onPress={onBack} accessibilityRole="button" accessibilityLabel="กลับไปเลือกภาพ" style={{ position: "absolute", left: 0, top: 4, width: 48, height: 48 }} />
-    </View>
   );
 }

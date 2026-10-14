@@ -60,7 +60,7 @@ export default function Cards() {
 
   return (
     <Screen>
-      <ScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: 48, gap: 14 }}>
+      <ScrollView keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: 48, gap: 14 }}>
         <HeaderBar title="บัตรทบทวน" />
 
         {!loaded ? <T muted>กำลังโหลด…</T> : total === 0 ? (

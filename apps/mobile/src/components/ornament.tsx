@@ -22,7 +22,7 @@ export function Medallion({ n, size = 60 }: { n: string; size?: number }) {
         <Polygon points={sq(Math.PI / 4)} fill="none" stroke={c} strokeWidth={1.6} />
         <Polygon points={sq(0)} fill="none" stroke={c} strokeWidth={1.6} />
       </Svg>
-      <Text style={{ color: theme.text, fontFamily: uiFont("700"), fontSize: digits > 4 ? 9 : digits > 3 ? 10.5 : 13 }}>{n}</Text>
+      <Text style={{ color: theme.text, fontFamily: uiFont("700"), fontSize: digits > 3 ? 11 : 13 }}>{n}</Text>
     </View>
   );
 }
@@ -45,6 +45,24 @@ export function TitleFrame({ ar, th }: { ar: string; th: string }) {
         <Ar size={22} center style={{ lineHeight: 40 }}>{ar}</Ar>
       </View>
       <T size={13} muted weight="600">{th}</T>
+    </View>
+  );
+}
+
+/** หัวคัมภีร์แบบกะทัดรัด: ชื่อไทยซ้าย · ชื่ออาหรับขวา (คนละบล็อก) + เส้นทองบางมีข้าวหลามตัดกลาง — สูงรวม ~48 (แทนกรอบใหญ่) */
+export function CollectionHeader({ ar, th }: { ar: string; th: string }) {
+  const { theme } = useTheme();
+  const c = theme.ornament ?? theme.accent;
+  return (
+    <View accessible accessibilityRole="header" accessibilityLabel={th} style={{ gap: 6 }}>
+      <View style={{ flexDirection: "row", alignItems: "center", gap: 12 }}>
+        <T size={15} weight="700" numberOfLines={1} style={{ flexShrink: 1 }}>{th}</T>
+        <View style={{ flex: 1 }}><Ar size={20} style={{ lineHeight: 34 }} >{ar}</Ar></View>
+      </View>
+      <Svg width="100%" height="10" viewBox="0 0 300 10" preserveAspectRatio="none">
+        <Path d="M0 5 H138 M162 5 H300" stroke={c} strokeWidth="1" opacity={0.7} />
+        <Path d="M150 0 L156 5 L150 10 L144 5 Z" fill={c} />
+      </Svg>
     </View>
   );
 }

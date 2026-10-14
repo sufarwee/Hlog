@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { ScrollView, View } from "react-native";
 import { useRouter } from "expo-router";
-import { themeList, type SetupChoices } from "@hlog/core";
+import { themeList, type SetupChoices, type ThemeId } from "@hlog/core";
 import { Button, Chip, Screen, Surface, T, Wordmark, FontSizeButton } from "@/components/ui";
 import { Logo } from "@/components/Logo";
 import { useApp } from "@/state/app";
@@ -51,7 +51,7 @@ export default function Setup() {
           <T weight="700">ธีม</T>
           <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 8 }}>
             <Chip label="ตามระบบ" selected={pref === "system"} onPress={() => setPref("system")} />
-            {themeList.map((t) => <Chip key={t.id} label={t.name.th} selected={pref === t.id} onPress={() => setPref(t.id)} />)}
+            {themeList.map((t) => <Chip key={t.id} label={t.name.th} selected={pref === t.id} onPress={() => setPref(t.id as ThemeId)} />)}
           </View>
         </Surface>
 

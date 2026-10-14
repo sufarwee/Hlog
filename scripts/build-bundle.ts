@@ -36,7 +36,7 @@ const copy = (db: Database, t: string, where = "") => { (db as any).make(t); db.
 
 const packs = [];
 packs.push(pack("base", (db) => {
-  for (const t of ["sources", "collections", "graders", "topics", "moods", "mood_topics", "mood_picks", "vocab", "vocab_meanings", "puzzles", "bundle_meta"]) copy(db, t);
+  for (const t of ["sources", "collections", "book_sections", "graders", "topics", "moods", "mood_topics", "mood_picks", "vocab", "vocab_meanings", "puzzles", "bundle_meta"]) copy(db, t);
   copy(db, "hadiths", `where id in (${SELECTED})`);
   for (const t of ["hadith_grades", "hadith_links", "hadith_topics", "hadith_vocab"]) copy(db, t, `where hadith_id in (${SELECTED})`);
   copy(db, "translations", `where lang = 'en' and source_id in ${CURATED}`);
@@ -71,8 +71,8 @@ for (const f of require("node:fs").readdirSync(MOBILE_ASSETS)) if (/^embedded-v\
   db.exec(`ATTACH '${MASTER}' AS m;`);
   const ddl = new Map((db.query("select name, sql from m.sqlite_master where type='table' and sql is not null and name not like 'sqlite_%'").all() as any[]).map((r) => [r.name, r.sql]));
   const idx = (db.query("select sql from m.sqlite_master where type='index' and sql is not null").all() as any[]).map((r) => r.sql as string);
-  for (const t of ["sources","collections","graders","topics","moods","mood_topics","mood_picks","vocab","vocab_meanings","puzzles","bundle_meta","hadiths","hadith_grades","hadith_links","hadith_topics","hadith_vocab","translations","explanations"]) db.exec(ddl.get(t)!);
-  for (const t of ["sources","collections","graders","topics","moods","mood_topics","mood_picks","vocab","vocab_meanings","puzzles"]) db.exec(`insert into ${t} select * from m.${t}`);
+  for (const t of ["sources","collections","book_sections","graders","topics","moods","mood_topics","mood_picks","vocab","vocab_meanings","puzzles","bundle_meta","hadiths","hadith_grades","hadith_links","hadith_topics","hadith_vocab","translations","explanations"]) db.exec(ddl.get(t)!);
+  for (const t of ["sources","collections","book_sections","graders","topics","moods","mood_topics","mood_picks","vocab","vocab_meanings","puzzles"]) db.exec(`insert into ${t} select * from m.${t}`);
   db.exec(`insert into hadiths select * from m.hadiths where id in (${SELECTED});`);
   for (const t of ["hadith_grades","hadith_links","hadith_topics","hadith_vocab"]) db.exec(`insert into ${t} select * from m.${t} where hadith_id in (select id from hadiths);`);
   db.exec(`insert into translations select * from m.translations where lang in ('en','th') and source_id in ${CURATED};`);

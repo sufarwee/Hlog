@@ -2,6 +2,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { ScrollView, View } from "react-native";
 import { useRouter } from "expo-router";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { buildQuestions, questionScore, quizResult, type QuizAnswer, type QuizLevel, type QuizQuestion } from "@hlog/core";
 import { Ionicons } from "@expo/vector-icons";
 import { Button, HeaderBar, Option, Screen, Surface, T } from "@/components/ui";
@@ -19,6 +20,7 @@ const BADGE = ["ก", "ข", "ค", "ง", "จ"];
 
 export default function Quiz() {
   const router = useRouter();
+  const insets = useSafeAreaInsets();
   const { theme } = useTheme();
   const { repo } = useRepo();
   const ud = useUserData();
@@ -60,7 +62,7 @@ export default function Quiz() {
   return (
     <Screen>
       <View style={{ flex: 1 }}>
-      <ScrollView contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: stage === "play" && done ? 230 : 40, gap: 14 }}>
+      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: 20, paddingBottom: stage === "play" && done ? 230 + insets.bottom : 40, gap: 14 }}>
         <HeaderBar title={stage === "play" ? `ข้อ ${i + 1} / ${qs.length}` : "แบบทดสอบหะดีษ"} />
 
         {stage === "level" && (
@@ -124,8 +126,8 @@ export default function Quiz() {
 
       {/* เฉลย: แถบล่างลอย ไม่บังคำถาม/ตัวเลือก */}
       {stage === "play" && q && done && (
-        <View style={{ position: "absolute", left: 12, right: 12, bottom: 16 }}>
-          <Surface style={{ padding: 16, gap: 8, borderWidth: 1.5, borderColor: right ? theme.ok : theme.warn }}>
+        <View style={{ position: "absolute", left: 12, right: 12, bottom: 8 + insets.bottom }}>
+          <Surface blur style={{ padding: 16, gap: 8, borderWidth: 1.5, borderColor: right ? theme.ok : theme.warn }}>
             <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
               <Ionicons name={right ? "checkmark-circle" : "close-circle"} size={22} color={right ? theme.ok : theme.warn} />
               <T weight="800" style={{ color: right ? theme.ok : theme.warn }}>{right ? `ถูกต้อง +${questionScore({ correct: true, hintsUsed: hints })}` : "ยังไม่ถูก"}</T>

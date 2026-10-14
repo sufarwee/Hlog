@@ -2,9 +2,8 @@
 import React, { useEffect, useState } from "react";
 import { Pressable, View } from "react-native";
 import { useRouter } from "expo-router";
-import { Ionicons } from "@expo/vector-icons";
 import type { HadithView } from "@hlog/core";
-import { Ar, Surface, T } from "@/components/ui";
+import { Ar, DecoIcon, Pill, Surface, T } from "@/components/ui";
 import { GradeBadge } from "./GradeBadge";
 import { useRepo } from "@/data/HadithProvider";
 import { useTheme } from "@/theme/ThemeProvider";
@@ -21,21 +20,16 @@ export function HadithCard({ id, label, hero }: { id: number; label?: string; he
     <Pressable onPress={() => router.push(`/hadith/${h.id}`)} accessibilityRole="button">
       {({ pressed }) => (
         <Surface style={{ padding: hero ? 22 : 18, gap: 12, opacity: pressed ? 0.85 : 1 }}>
-          {label ? (
-            <View style={{ flexDirection: "row", alignItems: "center", gap: 8 }}>
-              <View style={{ width: 18, height: 1.5, backgroundColor: theme.ornament ?? theme.accent }} />
-              <T size={12} weight="700" style={{ color: theme.ornament ?? theme.accent, letterSpacing: 1.2 }}>{label}</T>
-            </View>
-          ) : null}
           <Ar size={hero ? 26 : 22} style={{ lineHeight: hero ? 52 : 44 }}>{(h.matnAr ?? h.textAr).length > 220 ? (h.matnAr ?? h.textAr).slice(0, 220) + " …" : (h.matnAr ?? h.textAr)}</Ar>
           {title ? <T size={hero ? 19 : 17} weight="700" numberOfLines={3}>{title}</T> : null}
           <View style={{ flexDirection: "row", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
             <View style={{ flexDirection: "row", alignItems: "center", gap: 6, flexShrink: 1 }}>
-              <Ionicons name="book-outline" size={14} color={theme.textMuted} />
+              <DecoIcon name="book-outline" size={14} color={theme.textMuted} />
               <T size={13} muted numberOfLines={1} style={{ flexShrink: 1 }}>{h.hadithNo ? `${h.collectionName.th} · ${h.hadithNo}` : h.refLabel}</T>
             </View>
             <GradeBadge grade={h.grade} size="sm" />
           </View>
+          {label ? <Pill icon="sparkles-outline">{label}</Pill> : null}
         </Surface>
       )}
     </Pressable>

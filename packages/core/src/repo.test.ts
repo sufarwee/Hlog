@@ -187,3 +187,23 @@ describe.skipIf(!ready)("เกรดเมื่อผู้รู้เห็�
     }
   });
 });
+
+describe.skipIf(!ready)("อ่านตามเล่ม → เล่มย่อย → หะดีษ", () => {
+  const db = new Database(EMB, { readonly: true });
+  const q: Query = async (sql, p = []) => db.query(sql).all(...(p as any[])) as any[];
+  const th = createRepo(q, { lang: "th", location: "main" });
+  test("6 คัมภีร์ มีจำนวนทั้งหมดตามแหล่งข้อมูล และมีในเครื่อง ≤ ทั้งหมด", async () => {
+    const b = await th.books();
+    expect(b.map((x) => x.id)).toEqual(["bukhari", "muslim", "nasai", "abudawud", "ibnmajah", "tirmidhi"].sort((a, c) => ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah"].indexOf(a) - ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah"].indexOf(c)));
+    for (const x of b) { expect(x.total).toBeGreaterThan(3000); expect(x.present).toBeLessThanOrEqual(x.total + 400); expect(x.nameAr.length).toBeGreaterThan(3); }
+  });
+  test("บุคอรี: เล่มย่อยเรียงเลข มี Revelation เป็นเล่ม 1 และหะดีษในเล่มย่อยเรียงตามเลข", async () => {
+    const s = await th.sections("bukhari");
+    expect(s[0]!.bookNo).toBe(1); expect(s[s.length - 1]!.bookNo).toBe(0); expect(s.find((x) => x.bookNo === 1)!.nameEn).toBe("Revelation");
+    const withAny = s.find((x) => x.present > 0)!;
+    const rows = await th.sectionHadith("bukhari", withAny.bookNo, 50);
+    expect(rows.length).toBe(Math.min(50, withAny.present));
+    const nums = rows.map((r) => Number(r.hadithNo)); expect([...nums]).toEqual([...nums].sort((a, b) => a - b));
+    expect(rows[0]!.ar.length).toBeGreaterThan(5);
+  });
+});

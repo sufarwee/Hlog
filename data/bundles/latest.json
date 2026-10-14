@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "builtAt": "2026-10-14T18:21:30.128Z",
+  "builtAt": "2026-10-14T20:42:05.675Z",
   "packs": [
     {
       "name": "base",
       "file": "base-v1.sqlite.gz",
-      "gzBytes": 2660012,
-      "sha256": "cfa0713ed9d67bae3f18375aea941ea16e275266a0ae2862767c527e03eb51c0",
+      "gzBytes": 2670078,
+      "sha256": "47c26b4abe14acac449a348134b75a033de4a29f37384931e463b91075365eec",
       "embedded": true
     },
     {
