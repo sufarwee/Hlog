@@ -80,3 +80,17 @@ test("Reels ของฉัน: เก็บสไลด์+โน้ต+ลา�
   await ud.removeReel(7, 2); expect(await ud.getReel(7, 2)).toBeNull(); expect((await ud.listReels()).length).toBe(1);
   await ud.saveReel(7, 2, "en", "again"); expect((await ud.getReel(7, 2))!.text).toBe("again");
 });
+
+test("แต้ม: ได้ตามกติกา / ทำซ้ำวันเดียวกันไม่ได้เพิ่ม / เพดานกิจกรรมและรายวัน / แบบทดสอบทำซ้ำได้ / วันใหม่รีเซ็ต", async () => {
+  const ud = await make();
+  expect(await ud.addPoints("puzzle_jigsaw", "mali", 100)).toBe(15);
+  expect(await ud.addPoints("puzzle_jigsaw", "mali", 100)).toBe(0);                 // ภาพเดิม วันเดิม
+  expect(await ud.addPoints("puzzle_jigsaw", "taj", 100)).toBe(15);
+  expect(await ud.addPoints("puzzle_jigsaw", "kaaba", 100)).toBe(0);                // เต็มเพดานกิจกรรม 30/วัน
+  expect(await ud.addPoints("quiz", "easy", 100, 3)).toBe(16);
+  expect(await ud.addPoints("quiz", "easy", 100, 3)).toBe(14);                      // ชนเพดานรายวัน 60: 30+16 → เหลือ 14
+  expect(await ud.addPoints("spotdiff", "x", 100)).toBe(0);                         // เต็ม 60 แล้ว
+  expect((await ud.todayPoints(100)).total).toBe(60);
+  expect(await ud.addPoints("spotdiff", "x", 101)).toBe(10);                        // วันใหม่
+  expect(await ud.pointsTotal()).toBe(70);
+});

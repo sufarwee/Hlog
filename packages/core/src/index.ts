@@ -17,3 +17,6 @@ export * from "./userdata";
 export * from "./packs";
 export * from "./words";
 export * from "./phrases";
+export * from "./jigsaw";
+export * from "./spotdiff";
+export * from "./points";

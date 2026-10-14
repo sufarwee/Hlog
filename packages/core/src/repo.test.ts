@@ -146,7 +146,7 @@ describe.skipIf(!ready)("ที่มาของข้อมูลทุกช�
     const [id] = await th.random(1);
     const h = (await th.getHadith(id!))!;
     expect(["hadeethenc", "islamhouse-nawawi40-th"]).toContain(h.sources.local?.id);
-    expect(h.sources.ar.id).toBe("fawazahmed0");
+    expect(h.sources.ar.id).toBe(h.collection === "hadeethenc" ? "hadeethenc" : "fawazahmed0");   // บทที่จับคู่เลขไม่ได้ ตัวบทมาจาก HadeethEnc
   });
 });
 

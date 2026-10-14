@@ -11,6 +11,7 @@ import { useUserData } from "@/data/UserDataProvider";
 import { useTheme } from "@/theme/ThemeProvider";
 import { LANG_NAME, refLine, shareAsText } from "@/lib/share";
 import { noVoiceMessage, speak, stopSpeaking } from "@/lib/speak";
+import { givePoints } from "@/lib/points";
 
 const today = () => new Date().toISOString().slice(0, 10);
 const thaiDate = () => new Date().toLocaleDateString("th-TH", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -23,7 +24,7 @@ export default function Motto() {
   const [h, setH] = useState<HadithView | null>(null);
   const [saved, setSaved] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
-  useEffect(() => { (async () => { const id = (await repo.dailySet(today(), 1))[0] ?? (await repo.motto(today())); if (id != null) { setH(await repo.getHadith(id)); setSaved(await ud.isBookmarked(id)); } })(); return () => { stopSpeaking(); }; }, [repo, ud]);
+  useEffect(() => { (async () => { const id = (await repo.dailySet(today(), 1))[0] ?? (await repo.motto(today())); if (id != null) { setH(await repo.getHadith(id)); setSaved(await ud.isBookmarked(id)); void givePoints(ud, "motto", today()); } })(); return () => { stopSpeaking(); }; }, [repo, ud]);
 
   const tr = h?.local ?? h?.en ?? null, trLang = h?.local ? h.local.lang : "en";
   async function listen() { if (!h) return; setMsg(null); const r = await speak(h.matnAr ?? h.textAr, "ar"); if (r === "no-voice") setMsg(noVoiceMessage("อาหรับ")); }

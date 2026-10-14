@@ -1,0 +1,533 @@
+{
+ "updated": "2026-10-14T21:46:33.736Z",
+ "items": [
+  {
+   "key": "nabawi",
+   "cat": "place",
+   "title_th": "มัสยิดอัน-นะบะวีย์ (มะดีนะฮ์)",
+   "title_en": "The Prophet's Mosque, Medina",
+   "image": {
+    "file": "File:Al-Masjid an Nabawi.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "author": "Meshari Alawfi",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Al-Masjid_an_Nabawi.jpg",
+    "orig_size": [
+     1944,
+     2896
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มัสยิดอันนะบะวี",
+    "extract": "มัสยิดอันนะบะวี เป็นมัสยิดที่สองที่สร้างขึ้นโดยศาสดามุฮัมมัดที่มะดีนะฮ์ (สร้างหลังจากมัสยิดกุบาอ์) และมัสยิดที่ใหญ่เป็นอันดับ 2 กับสถานที่ศักดิ์สิทธิ์ในศาสนาอิสลามอันดับ 2 (เป็นรองเพียงมัสยิดอัลฮะรอมที่มักกะฮ์) ในแคว้นฮิญาซ ประเทศซาอุดีอาระเบีย",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%AD%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B0%E0%B8%9A%E0%B8%B0%E0%B8%A7%E0%B8%B5",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "umayyad",
+   "cat": "place",
+   "title_th": "มัสยิดอุมัยยะฮ์ (ดามัสกัส ซีเรีย)",
+   "title_en": "Umayyad Mosque, Damascus",
+   "image": {
+    "file": "File:Umayyad Mosque, Damascus.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Bernard Gagnon",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque,_Damascus.jpg",
+    "orig_size": [
+     3056,
+     2054
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มัสยิดอุมัยยะฮ์",
+    "extract": "มัสยิดอุมัยยะฮ์ เป็นที่รู้จักกันในชื่อ มัสยิดใหญ่แห่งดามัสกัส ตั้งอยู่ในย่านเมืองเก่าของดามัสกัส เป็นหนึ่งในมัสยิดที่ใหญ่และเก่าแก่ที่สุดในโลก ชาวมุสลิมเชื่อว่ามัสยิดอุมัยยะฮ์เป็นมัสยิดศักดิ์สิทธิ์ลําดับที่ 4 ของศาสนาอิสลาม",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%AD%E0%B8%B8%E0%B8%A1%E0%B8%B1%E0%B8%A2%E0%B8%A2%E0%B8%B0%E0%B8%AE%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "aqsa",
+   "cat": "place",
+   "title_th": "โดมหินแห่งเยรูซาเล็ม",
+   "title_en": "Dome of the Rock, Jerusalem",
+   "image": {
+    "file": "File:Jerusalem Dome of the rock BW 14.JPG",
+    "license": "Public domain",
+    "license_url": null,
+    "author": "Berthold Werner",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jerusalem_Dome_of_the_rock_BW_14.JPG",
+    "orig_size": [
+     3812,
+     2540
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "โดมแห่งศิลา",
+    "extract": "โดมแห่งศิลา เป็นศาสนสถานของศาสนาอิสลามที่เป็นที่ตั้งของศิลาฤกษ์, เป็นสถานที่ศักดิ์สิทธิ์ที่สุดของศาสนายูดาห์ และเป็นสิ่งก่อสร้างที่เด่นที่สุดบนเนินพระวิหารในกรุงเยรูซาเลม โดมทองสร้างเสร็จในปี ค.ศ. 691 ซึ่งทำให้เป็นสิ่งก่อสร้างของอิสลามที่เก่าที่สุดในโลก",
+    "url": "https://th.wikipedia.org/wiki/%E0%B9%82%E0%B8%94%E0%B8%A1%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%B2",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "kaaba",
+   "cat": "place",
+   "title_th": "กะอ์บะฮ์ (มักกะฮ์)",
+   "title_en": "The Kaaba, Mecca",
+   "image": {
+    "file": "File:Kaaba, Masjid Al-Haram, Mecca, Saudi Arabia - panoramio.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "GusJuned",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kaaba,_Masjid_Al-Haram,_Mecca,_Saudi_Arabia_-_panoramio.jpg",
+    "orig_size": [
+     5616,
+     3744
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "กะอ์บะฮ์",
+    "extract": "กะอ์บะฮ์ บางครั้งเรียกเป็น อัลกะอ์บะตุลมุชัรเราะฟะฮ์ เป็นอาคารหินที่ใจกลางมัสยิดอัลฮะรอม มัสยิดที่สำคัญที่สุดและสถานที่ศักดิ์สิทธิ์ในศาสนาอิสลาม ที่มักกะฮ์ ประเทศซาอุดีอาระเบีย มุสลิมถือว่าเป็น บัยตุลลอฮ์ และเป็นกิบลัต สำหรับมุสลิมทั่วโลก โครงสร้างปัจจุบันสร้างขึ้นหลังอาคารเดิมถูกเพลิงไหม้ทำลายในช่วงการล้อมมักกะฮ์โดยฝ่ายอุมัยยะฮ์ใน ค.ศ. 683",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%81%E0%B8%B0%E0%B8%AD%E0%B9%8C%E0%B8%9A%E0%B8%B0%E0%B8%AE%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "deadsea",
+   "cat": "quran",
+   "title_th": "ทะเลเดดซี",
+   "title_en": "The Dead Sea",
+   "image": {
+    "file": "File:Dead Sea, Jordan 02.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Bernard Gagnon",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dead_Sea,_Jordan_02.jpg",
+    "orig_size": [
+     3456,
+     2592
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "ทะเลเดดซี",
+    "extract": "ทะเลเดดซี หรือที่รู้จักกันในชื่ออื่น ๆ เป็นทะเลสาบน้ำเค็มที่ถูกล้อมด้วยแผ่นดิน มีอาณาเขตติดต่อกับประเทศจอร์แดนทางทิศตะวันออก ติดกับเวสต์แบงก์ทางทิศตะวันตก และประเทศอิสราเอลทางทิศตะวันตกเฉียงใต้ ทะเลสาบแห่งนี้ตั้งอยู่ในแอ่งปิดของหุบเขาจอร์แดนริฟต์ โดยมีแม่น้ำจอร์แดนเป็นลำน้ำสาขาหลัก",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B9%80%E0%B8%94%E0%B8%94%E0%B8%8B%E0%B8%B5",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "hegra",
+   "cat": "quran",
+   "title_th": "อัล-หิจญ์ (มะดาอิน ซอลิห์)",
+   "title_en": "Hegra (Mada'in Salih)",
+   "image": {
+    "file": "File:27, Hegra (Mada'in Salih), Saudi Arabia - 53535097234.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "author": "Following Hadrian",
+    "source_url": "https://commons.wikimedia.org/wiki/File:27,_Hegra_(Mada%27in_Salih),_Saudi_Arabia_-_53535097234.jpg",
+    "orig_size": [
+     6016,
+     4016
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มะดาอินศอเลียะห์",
+    "extract": "มะดาอินศอเลียะห์ หรือเรียกอีกชื่อหนึ่งว่า อัลฮิจญร์ เป็นโบราณสถานที่ตั้งอยู่ในบริเวณอัลอูลาของแคว้นมะดีนะฮ์ ฮิญาซ ซาอุดีอาระเบีย ซากส่วนใหญ่มาจากสมัยราชอาณาจักรแนบาเทีย และมีบางส่วนมาจากยุคของลิฮยานและจักรวรรดิโรมัน อีกด้วย",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B0%E0%B8%94%E0%B8%B2%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B8%A8%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B8%A2%E0%B8%B0%E0%B8%AB%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "ottoman",
+   "cat": "empire",
+   "title_th": "จักรวรรดิออตโตมัน (แผนที่ ค.ศ. 1683)",
+   "title_en": "Ottoman Empire, 1683",
+   "image": {
+    "file": "File:Ottoman Empire map 1683 (orthographic projection).png",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Muhammad782",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ottoman_Empire_map_1683_(orthographic_projection).png",
+    "orig_size": [
+     1280,
+     1280
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "จักรวรรดิออตโตมัน",
+    "extract": "จักรวรรดิออตโตมัน เป็นรัฐที่ควบคุมยุโรปตะวันออกเฉียงใต้, เอเชียตะวันตก และแอฟริกาเหนือตั้งแต่ศตวรรษที่ 14 ถึงต้นศตวรรษที่ 20 จักรวรรดินี้ก่อตั้งในช่วงปลายศตวรรษที่ 13 ในภาคตะวันตกเฉียงเหนือของอานาโตเลียในเมืองเซอกืต (ปัจจุบันคือจังหวัดบีเลจิค) โดยผู้นำเผ่าเตอร์โกแมนสุลต่านออสมันที่ 1 หลัง พ.ศ. 1897 พวกออตโตมันได้ข้ามไปยังฝั่งยุโรปและพิชิตคาบสมุทรบอลข่าน, เบย์ลิก ออตโตมันจึงเปลี่ยนเป็นจักรวรรดิข้ามทวีปนำโดยสุลต่านเมห์เหม็ดได้พิชิตพิชิตกรุงคอนสแตนติโนเปิลใน พ.ศ. 1996 ทำให้จักรวรรดิไบแซนไทน์สิ้นสุดลง จักรวรรดิออตโตมันเริ่มเสี่อมถอยอย่างช้า ๆ จนกระทั่งล่มสลายหลังสงครามโลกครั้งที่หนึ่ง โดยอยู่ร่วมกับฝ่ายมหาอำนาจกลางแห่งจักรวรรดิเยอรมัน, จักรวรรดิออสเตรีย-ฮังการี และราชอาณาจักรบัลแกเรียที่เป็นฝ่ายแพ้สงคราม",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%AD%E0%B8%AD%E0%B8%95%E0%B9%82%E0%B8%95%E0%B8%A1%E0%B8%B1%E0%B8%99",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "mali",
+   "cat": "empire",
+   "title_th": "จักรวรรดิมาลี",
+   "title_en": "The Mali Empire",
+   "image": {
+    "file": "File:The Mali Empire.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Gabriel Moss",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Mali_Empire.jpg",
+    "orig_size": [
+     3000,
+     2250
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "จักรวรรดิมาลี",
+    "extract": "จักรวรรดิมาลี หรือ จักรวรรดิมานดิง หรือ มานเดนคูรูฟา คือวัฒนธรรมแอฟริกาตะวันตกของชนมันดิงคา ที่รุ่งเรืองระหว่างราว คริสต์ทศวรรษ 1230 จนถึง คริสต์ทศวรรษ 1600 จักรวรรดิก่อตั้งโดย Sundiata Keita และมีชื่อเสียงถึงความมั่งคั่งของประมุขโดยเฉพาะมันซามูซา จักรวรรดิมาลีมีอิทธิพลทางวัฒนธรรมอันลึกซึ้งต่อแอฟริกาตะวันตก ซึ่งทำให้เกิดการเผยแพร่ของภาษา กฎหมาย และประเพณีตามลำแม่น้ำไนเจอร์ อาณาบริเวณของมาลีรวมกันมีขนาดใหญ่กว่ายุโรปตะวันตกและประกอบด้วยอาณาจักรบริวารและจังหวัดต่างๆ",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B5",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "almoravid",
+   "cat": "empire",
+   "title_th": "ราชวงศ์อัล-มุรอบิฏูน (โมร็อกโกและอันดาลุส)",
+   "title_en": "The Almoravids",
+   "image": {
+    "file": "File:Almoravids map in Tamazight.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Achawi batnaa",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Almoravids_map_in_Tamazight.jpg",
+    "orig_size": [
+     1607,
+     2137
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "Almoravid dynasty",
+    "extract": "The Almoravid dynasty was a Berber Muslim dynasty centered in the territory of present-day Morocco. It established an empire that stretched over the western Maghreb and al-Andalus, starting in the 1050s and lasting until its fall to the Almohads in 1147.",
+    "url": "https://en.wikipedia.org/wiki/Almoravid_dynasty",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "canon",
+   "cat": "science",
+   "title_th": "อัล-ก็อนูน ฟิฏ-ฏิบ ของอิบนุ สีนา",
+   "title_en": "The Canon of Medicine (Ibn Sina)",
+   "image": {
+    "file": "File:The Canon of Medicine.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Coffeetalkh",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Canon_of_Medicine.jpg",
+    "orig_size": [
+     3619,
+     2302
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "อัลกอนูนฟีอัฏฏิบบ์",
+    "extract": "อัลกอนูนฟีอัฏฏิบบ์ เป็นสารานุกรมทางการแพทย์ห้าเล่มที่รวบรวมโดยแพทย์-ปรัชญามุสลิมชาวเปอร์เซีย อิบน์ ซีนา ใน ค.ศ. 1025 โดยกล่าวถึงภาพรวมของความรู้ด้านแพทยศาสตร์ของโลกอิสลาม ซึ่งได้รับอิทธิพลจากสมัยก่อนหน้า เช่น แพทยศาสตร์แบบกรีก-โรมัน (โดยเฉพาะเกเลน), แพทยแผนเปอร์เซีย, แพทย์แผนจีน และแพทย์แผนอินเดีย",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%81%E0%B8%AD%E0%B8%99%E0%B8%B9%E0%B8%99%E0%B8%9F%E0%B8%B5%E0%B8%AD%E0%B8%B1%E0%B8%8F%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%9A%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "zahrawi",
+   "cat": "science",
+   "title_th": "อัซ-ซะฮ์รอวีย์ บิดาแห่งศัลยกรรม",
+   "title_en": "Al-Zahrawi's medical treatise",
+   "image": {
+    "file": "File:Al-Zahrawi's medical treatise in Shamakhi.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Aykhan Zayedzadeh",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Al-Zahrawi%27s_medical_treatise_in_Shamakhi.jpg",
+    "orig_size": [
+     4608,
+     3456
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "Al-Zahrawi",
+    "extract": "Abū al-Qāsim Khalaf ibn al-'Abbās al-Zahrāwī al-Ansari, popularly known as al-Zahrawi, Latinised as Albucasis or Abulcasis, was an Arab physician, surgeon and chemist from al-Andalus. He is considered one of the greatest surgeons of the Middle Ages.",
+    "url": "https://en.wikipedia.org/wiki/Al-Zahrawi",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "alhambra",
+   "cat": "place",
+   "title_th": "พระราชวังอัล-หัมรออ์ (กรานาดา)",
+   "title_en": "The Alhambra, Granada",
+   "image": {
+    "file": "File:Court of the Lions, Alhambra de Granada (Spain).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Heparina1985",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Court_of_the_Lions,_Alhambra_de_Granada_(Spain).jpg",
+    "orig_size": [
+     4032,
+     3024
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "อาลัมบรา",
+    "extract": "อาลัมบรา คือพระราชวังและป้อมปราการตั้งอยู่ที่เมืองกรานาดาในแคว้นอันดาลูซิอา ทางภาคใต้ของประเทศสเปน สร้างขึ้นระหว่างปี ค.ศ. 1248-1354 โดยกษัตริย์มุสลิมชาวมัวร์ สุลต่านมุฮัมมัดที่ 1 อิบน์ นัสร์แห่งราชวงศ์นาสริด ซึ่งเป็นราชวงศ์ของชาวมุสลิมราชวงศ์สุดท้ายในสเปน คำว่า \"อาลัมบรา\" มาจากคำในภาษาอาหรับว่า \"อัลฮัมรออ์\" แปลว่า \"(สิ่ง) ที่มีสีแดง\" เนื่องจากตัวป้อมปราการนั้นก่อสร้างด้วยหิน ดิน และอิฐสีแดง ส่วนอาคารอื่น ๆ ซึ่งสร้างด้วยใช้ปูนขาวเป็นส่วนประกอบก็จะเห็นเป็นสีออกแดง ๆ เช่นกัน",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A1%E0%B8%9A%E0%B8%A3%E0%B8%B2",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "kairouan",
+   "cat": "place",
+   "title_th": "มัสยิดใหญ่แห่งก็อยรอวาน (ตูนิเซีย)",
+   "title_en": "Great Mosque of Kairouan",
+   "image": {
+    "file": "File:Great Mosque of Kairouan courtyard.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "author": "ovancantfort",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Kairouan_courtyard.jpg",
+    "orig_size": [
+     2048,
+     1536
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "Great Mosque of Kairouan",
+    "extract": "The Great Mosque of Kairouan, also known as the Mosque of Uqba, is a mosque situated in the UNESCO World Heritage town of Kairouan, Tunisia and is one of the largest Islamic monuments in North Africa.",
+    "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "djenne",
+   "cat": "place",
+   "title_th": "มัสยิดใหญ่แห่งเจนเน (มาลี)",
+   "title_en": "Great Mosque of Djenné",
+   "image": {
+    "file": "File:Djenne great mud mosque.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "author": "Ruud Zwart",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+    "orig_size": [
+     2048,
+     1362
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มัสยิดใหญ่แห่งเจนเน",
+    "extract": "มัสยิดใหญ่แห่งเจนเน เป็นสิ่งก่อสร้างที่ถูกวิเคราะห์โดยสถาปนิกหลายคนว่าเป็นหนึ่งในความสำเร็จของสถาปัตยกรรมซูดาน-ซาเฮล ตั้งอยู่ในเมืองเจนเน ประเทศมาลี บนที่ราบน้ำท่วมถึงของแม่น้ำบานี มัสยิดแรกสร้างขึ้นในคริสต์ศตวรรษที่ 13 แต่สิ่งก่อสร้างปัจจุบันถูกสร้างใน ค.ศ.1907 มัสยิดนี้ถูกรวมกับ \"เมืองเก่าแห่งเจนเน\" ในแหล่งมรดกโลกของยูเนสโกใน ค.ศ. 1988",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%88%E0%B8%99%E0%B9%80%E0%B8%99",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "cordoba",
+   "cat": "place",
+   "title_th": "มัสยิดใหญ่แห่งกอร์โดบา",
+   "title_en": "Mosque–Cathedral of Córdoba",
+   "image": {
+    "file": "File:Columns - La Mezquita - Córdoba.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "José Luiz",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Columns_-_La_Mezquita_-_C%C3%B3rdoba.JPG",
+    "orig_size": [
+     5184,
+     3456
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มัสยิด–อาสนวิหารกอร์โดบา",
+    "extract": "อาสนวิหาร และอดีต มัสยิดใหญ่แห่งกอร์โดบา มีชื่อเรียกในศาสนาคริสต์ว่า อาสนวิหารแม่พระรับเกียรติยกขึ้นสวรรค์ และเป็นที่รู้จักในท้องถิ่นว่า มัสยิด-อาสนวิหารกอร์โดบา ปัจจุบันเป็นแหล่งมรดกโลกร่วมกับพื้นที่ส่วนประวัติศาสตร์ ตั้งอยู่ในเมืองกอร์โดบา ในแคว้นอันดาลูซิอา ทางตอนใต้ของประเทศสเปน",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E2%80%93%E0%B8%AD%E0%B8%B2%E0%B8%AA%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%94%E0%B8%9A%E0%B8%B2",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "samarkand",
+   "cat": "city",
+   "title_th": "เมืองซามาร์คันด์ (เรจิสถาน)",
+   "title_en": "Registan, Samarkand",
+   "image": {
+    "file": "File:Tilya-Kori Madrasa 01.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "Bernard Gagnon",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tilya-Kori_Madrasa_01.jpg",
+    "orig_size": [
+     4227,
+     2734
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "Registan",
+    "extract": "Registan, officially the Registan Square is a historic public square in the city of Samarkand, Uzbekistan. It served as the heart of the Timurid Empire and later as the city's commercial, educational, and ceremonial center. The square is famed for its ensemble of three madrasas : the Ulugh Beg Madrasa of the Timurid period, the Sherdar Madrasa and the Tilakari Madrasa, built later under the Janid dynasty—which together represent some of the finest achievements of Islamic architecture in Central Asia. Renowned for its soaring iwans, turquoise domes, intricate mosaic tilework, and geometric ornamentation, Registan is considered one of the greatest examples of Timurid and Persian-influenced architecture..",
+    "url": "https://en.wikipedia.org/wiki/Registan",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "isfahan",
+   "cat": "city",
+   "title_th": "มัสยิดชาห์ อิสฟาฮาน (อิหร่าน)",
+   "title_en": "Shah Mosque, Isfahan",
+   "image": {
+    "file": "File:Mezquita Shah, Isfahán, Irán, 2016-09-20, DD 71-73 HDR.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Diego Delso",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mezquita_Shah,_Isfah%C3%A1n,_Ir%C3%A1n,_2016-09-20,_DD_71-73_HDR.jpg",
+    "orig_size": [
+     5276,
+     5278
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "Shah Mosque",
+    "extract": "Shah Mosque may refer to:Shah Mosque (Isfahan), also known as the New Abbasi Mosque or Royal Mosque, in Isfahan, Iran\nShah Mosque (Mashhad), a mosque in Mashhad\nShah Mosque (Tehran), also known as the Soltāni Mosque, in Tehran, Iran",
+    "url": "https://en.wikipedia.org/wiki/Shah_Mosque",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "taj",
+   "cat": "empire",
+   "title_th": "ทัชมาฮาล (ราชวงศ์โมกุล อินเดีย)",
+   "title_en": "Taj Mahal (Mughal Empire)",
+   "image": {
+    "file": "File:Taj Mahal, Agra, India edit2.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Yann; edited by King of Hearts",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg",
+    "orig_size": [
+     3840,
+     2525
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "ทัชมาฮาล",
+    "extract": "ทัชมาฮาล หรือ ตาชมหัล เป็นอาคารฝังพระศพสร้างด้วยหินอ่อนสีขาวงาช้าง ตั้งอยู่บนฝั่งแม่น้ำทางใต้ของแม่น้ำยมุนา ในเมืองอัคระ รัฐอุตตรประเทศ ประเทศอินเดีย ทัชมาฮาลเริ่มสร้างขึ้นในปี 1632 โดยจักรพรรดิโมกุล จักรพรรดิชาห์ชะฮัน เพื่อตั้งพระศพของพระสนมเอก มุมตาซ มหัล และเป็นที่ตั้งพระศพของจักรพรรดิชาห์ชะฮันเอง ทัชมาฮาลประกอบด้วยตัวอาคารสุสาน, มัสยิด และเกสต์เฮาส์ รายล้อมด้วยสวน การก่อสร้างทัชมาฮาลสำเร็จสมบูรณ์ในปี 1643 แต่มีการก่อสร้างในเฟสอื่น ๆ ของโครงการที่ดำเนินต่อไปอีกกว่า 10 ปี",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%97%E0%B8%B1%E0%B8%8A%E0%B8%A1%E0%B8%B2%E0%B8%AE%E0%B8%B2%E0%B8%A5",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "qutb",
+   "cat": "empire",
+   "title_th": "กุตุบมีนาร์ (รัฐสุลต่านเดลี อินเดีย)",
+   "title_en": "Qutb Minar (Delhi Sultanate)",
+   "image": {
+    "file": "File:Qutb Minar with Neem Tree.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Shikhers",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_with_Neem_Tree.jpg",
+    "orig_size": [
+     3000,
+     4500
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "กุตุบมีนาร์",
+    "extract": "กุตุบมีนาร์, กุตับมีนาร์ หรือ กุตบ์มีนาร์ เป็นหออะษานที่ตั้งอยู่ในหมู่โบราณสถานกุตุบ แหล่งมรดกโลกของยูเนสโก ตั้งอยู่ในเขตเมหราวลี ในเดลี ประเทศอินเดีย กุตุบมีนาร์มีความสูง 73 เมตร หรือเทียบเท่าอาคารสูง 5 ชั้น โดยมีฐานบนดินเส้นผ่านศูนย์กลาง 14.3 เมตร และ บนยอดสุดเส้นผ่าศูนย์กลาง 2.7 เมตร ประกอบด้วยบันไดวน 379 ขั้น",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%81%E0%B8%B8%E0%B8%95%E0%B8%B8%E0%B8%9A%E0%B8%A1%E0%B8%B5%E0%B8%99%E0%B8%B2%E0%B8%A3%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "badshahi",
+   "cat": "empire",
+   "title_th": "มัสยิดบาดชาฮี (ละฮอร์ ปากีสถาน)",
+   "title_en": "Badshahi Mosque, Lahore",
+   "image": {
+    "file": "File:Badshahi Mosque (Lahore).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Muhammad Umair Mirza",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Badshahi_Mosque_(Lahore).jpg",
+    "orig_size": [
+     1911,
+     3271
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มัสยิดบาดชาฮี",
+    "extract": "มัสยิดบาดชาฮี เป็นมัสยิดใหญ่นิกายซุนนี สร้างขึ้นในสมัยโมกุล ตั้งอยู่ที่ลาฮอร์ แคว้นปัญจาบ ประเทศปากีสถาน ตั้งอยู่ทางตะวันตกของป้อมลาฮอร์ และได้รับการยอมรับว่าเป็นหนึ่งในจุดสนใจที่โดดเด่นแลมีชื่อเสียงที่สุดของลาฮอร์ มีการบูรณะใหญ่นับตั้งแต่ปี 1939 เป็นต้นมาภายใต้การระดมทุนโดยสีกันทร ฮายัต ข่าน และภายใต้การดูแลของสถาปนิก นาวับ อาลัม ยัร ยุง บะฮาดูร เนื่องจากข่านมีส่วนอย่างมากในกาทำนุบำรุงมัสยิดครั้งใหญ่นี้ ร่างของเขาเมื่อเสียชีวิตได้นำไปฝังอยู่เยื้องกับมัสยิดบาดชาฮีที่ฮะญูรีบาฆ",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%9A%E0%B8%B2%E0%B8%94%E0%B8%8A%E0%B8%B2%E0%B8%AE%E0%B8%B5",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "jam",
+   "cat": "city",
+   "title_th": "หออะซานแห่งญาม (อัฟกานิสถาน)",
+   "title_en": "Minaret of Jam, Afghanistan",
+   "image": {
+    "file": "File:Minaret Jam ghor Afghanistan.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "AhmadElhan",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Minaret_Jam_ghor_Afghanistan.jpg",
+    "orig_size": [
+     3072,
+     2304
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "หออะษานแห่งจอม",
+    "extract": "หออะษานแห่งจอม เป็นแหล่งมรดกโลกยูเนสโกในภาคตะวันตกของประเทศอัฟกานิสถาน ตั้งอยู่ในพื้นที่ห่างไกลและเข้าถึงยากของอำเภอชาฮ์รัก จังหวัดโฆร์ ริมแม่น้ำฮารี หออะษานนี้มีความสูง 65-เมตร (213-ฟุต) หรือบางแหล่งระบุว่า 62-เมตร (203-ฟุต) สร้างขึ้นในราวปี 1190 โดยใช้อิฐอบ และเป็นที่รู้จักการจัดเรียงอิฐที่วิจิตร งานปูนแต่ง และการตกแต่งกระเบื้องเคลือบสีสดใสและงดงาม ซึ่งแสดงลวดลายอักษรวิจิตรอิสลามในอักษรทั้งกูฟิกและนักคี ลวดลายเรขาคณิต และถ้อยคำจากอัลกุรอาน หออะษานแห่งจอมขึ้นทะเบียนเป็นแหล่งมรดกโลกที่กำลังตกอยู่ในภาวะอันตรายในปี 2002 และยังคงอยู่จนถึงปัจจุบัน จากการผุกร่อนรุนแรงและขาดการอนุรักษ์อย่างจริงจัง ในปี 2014 บีบีซีรายงานว่าหอตกอยู่ในภาวะอันตรายเสี่ยงต่อการถล่มได้ทุกเมื่อ",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%AB%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B8%A9%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "mazar",
+   "cat": "city",
+   "title_th": "มัสยิดสีน้ำเงินแห่งมะซาร์อีชารีฟ (อัฟกานิสถาน)",
+   "title_en": "Blue Mosque, Mazar-i-Sharif",
+   "image": {
+    "file": "File:Blue Mosque Courtyard Dusk Wikimedia Commons.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Benh LIEU SONG (Flickr)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+    "orig_size": [
+     7937,
+     5580
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "ฮัซรัต อะลี มะซาร์",
+    "extract": "ฮัซรัต อะลี มะซาร์ หรือ มัสยิดสีน้ำเงิน เป็นมัสยิดในมะซารีชารีฟ จังหวัดบัลฆ์ ประเทศอัฟกานิสถาน ซึ่งชาวมุสลิมซุนนีเชื่อว่าเป็นที่ตั้งของสุสานของฮัซรัต อะลี อิบน์ อะบี ฏอลิบ ซึ่งชาวซุนนีเชื่อว่าเป็นเคาะลิฟที่ถูกต้ององค์ที่สี่ ที่ซึ่งรายปีมีการเฉลิมฉลองนาวรูซซึ่งจัดในชื่อ Jahenda Bala และมีการชักธงศักดิ์สิทธิ์และศาสนิกชนจะสัมผัสธงนั้นเพื่อรับพร",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%AE%E0%B8%B1%E0%B8%8B%E0%B8%A3%E0%B8%B1%E0%B8%95_%E0%B8%AD%E0%B8%B0%E0%B8%A5%E0%B8%B5_%E0%B8%A1%E0%B8%B0%E0%B8%8B%E0%B8%B2%E0%B8%A3%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

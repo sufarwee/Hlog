@@ -12,6 +12,7 @@ import { useApp } from "@/state/app";
 import { useTheme } from "@/theme/ThemeProvider";
 import { LANG_NAME, noticeText, refLine } from "@/lib/share";
 import { noVoiceMessage, speak, stopSpeaking } from "@/lib/speak";
+import { givePoints } from "@/lib/points";
 
 type Slide =
   | { key: string; kind: "ar"; h: HadithView; idx: number; of: number; text: string }
@@ -37,7 +38,9 @@ export default function Reels() {
   const [color, setColor] = useState<StrokeColor>("ornament");
   const [msg, setMsg] = useState<string | null>(null);
   const list = useRef<FlatList<Slide>>(null);
-  const onViewable = useRef(({ viewableItems }: { viewableItems: Array<{ index: number | null }> }) => { const i = viewableItems[0]?.index; if (i != null) { stopSpeaking(); setMsg(null); setCur(i); } }).current;
+  const slidesRef = useRef<Slide[]>([]); slidesRef.current = slides;
+  const udRef = useRef(ud); udRef.current = ud;
+  const onViewable = useRef(({ viewableItems }: { viewableItems: Array<{ index: number | null }> }) => { const i = viewableItems[0]?.index; if (i != null) { stopSpeaking(); setMsg(null); setCur(i); if (slidesRef.current[i]?.kind === "done") void givePoints(udRef.current, "reels", today()); } }).current;
 
   useEffect(() => {
     (async () => {

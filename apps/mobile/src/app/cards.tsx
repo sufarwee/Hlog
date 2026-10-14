@@ -14,6 +14,7 @@ import { useUserData } from "@/data/UserDataProvider";
 import { useTheme } from "@/theme/ThemeProvider";
 import { useApp } from "@/state/app";
 import { kvGet, kvSet } from "@/lib/kv";
+import { givePoints } from "@/lib/points";
 import { translate, type Tr } from "@/lib/translate";
 import { LANG_NAME } from "@/lib/share";
 import { noVoiceMessage, speak, stopSpeaking } from "@/lib/speak";
@@ -101,6 +102,7 @@ export default function Practice() {
   async function rate(a: SrsAnswer) {
     const id = queue[0]; if (id == null) return;
     await ud.reviewCard(id, a, today);
+    void givePoints(ud, "practice", String(id));
     setQueue((q) => q.slice(1)); setDone((d) => d + 1);
     if (queue.length === 1) await ud.recordResult("flashcard", "daily", done + 1, 3);
   }

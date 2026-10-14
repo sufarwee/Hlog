@@ -144,6 +144,24 @@
       "status": "candidate",
       "license_ok": false,
       "note": "ใช้ฟรี แต่ license รายเล่ม ต้องตรวจ · ยังไม่ยืนยันว่ามีหนังสือ sharh เล่มไหน"
+    },
+    {
+      "id": "wikimedia-commons",
+      "origin_type": "website",
+      "origin": "commons.wikimedia.org (ภาพประวัติศาสตร์อิสลาม เฉพาะ Public domain / CC0 / CC BY / CC BY-SA)",
+      "url": "https://commons.wikimedia.org",
+      "status": "in_use",
+      "license_ok": true,
+      "note": "เจ้าของอนุมัติทิศทาง 2026-10-15 · ต้องแสดงผู้สร้าง+สัญญาอนุญาต+ลิงก์ทุกภาพ (ทำแล้วใน HistoryStory) · รายการ+สัญญาอนุญาต: data/seed/history.json · ภาพ CC BY-SA ใช้ได้ แต่ห้ามอ้างว่าเป็นของ Hlog"
+    },
+    {
+      "id": "wikipedia",
+      "origin_type": "website",
+      "origin": "th/en.wikipedia.org (ข้อความสรุปประวัติ ไม่แก้ไข)",
+      "url": "https://www.wikipedia.org",
+      "status": "in_use",
+      "license_ok": true,
+      "note": "CC BY-SA 4.0 — แสดงที่มา+ลิงก์บทความ · ไม่แก้ข้อความ · เป็นข้อมูลทั่วไป ไม่ใช่คำอธิบายศาสนา · บทที่ไม่มีฉบับไทยแสดงอังกฤษพร้อมป้ายบอก"
     }
   ]
 }

@@ -9,6 +9,7 @@ import { Button, HeaderBar, Option, Screen, Surface, T } from "@/components/ui";
 import { Snippet } from "@/components/hadith/Snippet";
 import { useRepo } from "@/data/HadithProvider";
 import { useUserData } from "@/data/UserDataProvider";
+import { givePoints } from "@/lib/points";
 import { useTheme } from "@/theme/ThemeProvider";
 
 const LEVELS: Array<{ id: QuizLevel; th: string; hint: string }> = [
@@ -54,6 +55,7 @@ export default function Quiz() {
     if (i + 1 < qs.length) { setI(i + 1); setPicked(null); setHints(0); return; }
     const r = quizResult(answers);
     await ud.recordResult("quiz", level, r.score, r.stars);
+    void givePoints(ud, "quiz", level, r.stars);
     setStage("result");
   }
 

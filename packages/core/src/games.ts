@@ -19,7 +19,8 @@ export const gameCategories: Record<GameCategory, { th: string; en: string; hint
 export const games: GameDef[] = [
   { id: "quiz",       category: "general", name: { th: "แบบทดสอบหะดีษ", en: "Hadith Quiz" },  phase: 1, needsReading: true,  design: "quiz.md" },
   { id: "flashcard",  category: "general", name: { th: "ฝึกภาษาด้วยหะดีษ", en: "Language practice" },   phase: 1, needsReading: true,  design: "flashcard.md" },
-  { id: "puzzle",     category: "kids",    name: { th: "ต่อภาพกิจกรรม", en: "Picture Puzzle" }, phase: 1, needsReading: false, design: "puzzle.md" },
+  { id: "puzzle",     category: "kids",    name: { th: "ต่อภาพ", en: "Picture Puzzle" }, phase: 1, needsReading: false, design: "puzzle.md" },
+  { id: "spotdiff",   category: "casual",  name: { th: "จับผิดภาพ",       en: "Spot the Difference" }, phase: 1, needsReading: false, design: "spotdiff.md" },
   { id: "crossword",  category: "casual",  name: { th: "ปริศนาอักษรไขว้", en: "Word Cross" },   phase: 2, needsReading: true,  design: "crossword.md" },
 ];
 

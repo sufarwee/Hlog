@@ -8,6 +8,7 @@ import { ThemeProvider, useTheme } from "@/theme/ThemeProvider";
 import { AppProvider } from "@/state/app";
 import { HadithProvider } from "@/data/HadithProvider";
 import { UserDataProvider } from "@/data/UserDataProvider";
+import { ToastHost } from "@/components/ToastHost";
 
 function Inner() {
   const { theme } = useTheme();
@@ -17,6 +18,7 @@ function Inner() {
     <>
       <StatusBar style={theme.mode === "dark" ? "light" : "dark"} />
       <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: "transparent" } }} />
+      <ToastHost />
     </>
   );
 }

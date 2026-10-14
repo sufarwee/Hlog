@@ -1,0 +1,410 @@
+{
+ "_note": "รายการภาพ+บทความที่เลือก (2026-10-15) — ภาพจาก Wikimedia Commons (เฉพาะ Public domain/CC0/CC BY/CC BY-SA) · ข้อความประวัติจาก Wikipedia (CC BY-SA 4.0) · ห้ามแก้ข้อความ · ปราชญ์ใช้ผลงาน/ต้นฉบับ ไม่ใช้ภาพใบหน้า (สมมติฐานเริ่มต้น รอเจ้าของยืนยัน) · cat: place/quran/empire/science/city/thai · รายการที่มี \"search\" ให้สคริปต์เลือกภาพแรกที่สัญญาอนุญาตผ่านและมีขนาดพอ (ต้องตรวจตาก่อนใช้จริง)",
+ "items": [
+  {
+   "key": "nabawi",
+   "cat": "place",
+   "title_th": "มัสยิดอัน-นะบะวีย์ (มะดีนะฮ์)",
+   "title_en": "The Prophet's Mosque, Medina",
+   "commons": "File:Al-Masjid an Nabawi.jpg",
+   "wiki": [
+    "Prophet's Mosque"
+   ]
+  },
+  {
+   "key": "umayyad",
+   "cat": "place",
+   "title_th": "มัสยิดอุมัยยะฮ์ (ดามัสกัส ซีเรีย)",
+   "title_en": "Umayyad Mosque, Damascus",
+   "commons": "File:Umayyad Mosque, Damascus.jpg",
+   "wiki": [
+    "Umayyad Mosque"
+   ]
+  },
+  {
+   "key": "aqsa",
+   "cat": "place",
+   "title_th": "โดมหินแห่งเยรูซาเล็ม",
+   "title_en": "Dome of the Rock, Jerusalem",
+   "commons": "File:Jerusalem Dome of the rock BW 14.JPG",
+   "wiki": [
+    "Dome of the Rock"
+   ]
+  },
+  {
+   "key": "kaaba",
+   "cat": "place",
+   "title_th": "กะอ์บะฮ์ (มักกะฮ์)",
+   "title_en": "The Kaaba, Mecca",
+   "commons": "File:Kaaba, Masjid Al-Haram, Mecca, Saudi Arabia - panoramio.jpg",
+   "wiki": [
+    "Kaaba"
+   ]
+  },
+  {
+   "key": "deadsea",
+   "cat": "quran",
+   "title_th": "ทะเลเดดซี",
+   "title_en": "The Dead Sea",
+   "commons": "File:Dead Sea, Jordan 02.jpg",
+   "wiki": [
+    "Dead Sea"
+   ]
+  },
+  {
+   "key": "hegra",
+   "cat": "quran",
+   "title_th": "อัล-หิจญ์ (มะดาอิน ซอลิห์)",
+   "title_en": "Hegra (Mada'in Salih)",
+   "commons": "File:27, Hegra (Mada'in Salih), Saudi Arabia - 53535097234.jpg",
+   "wiki": [
+    "Hegra (Saudi Arabia)",
+    "Hegra"
+   ]
+  },
+  {
+   "key": "ottoman",
+   "cat": "empire",
+   "title_th": "จักรวรรดิออตโตมัน (แผนที่ ค.ศ. 1683)",
+   "title_en": "Ottoman Empire, 1683",
+   "commons": "File:Ottoman Empire map 1683 (orthographic projection).png",
+   "wiki": [
+    "Ottoman Empire"
+   ]
+  },
+  {
+   "key": "mali",
+   "cat": "empire",
+   "title_th": "จักรวรรดิมาลี",
+   "title_en": "The Mali Empire",
+   "commons": "File:The Mali Empire.jpg",
+   "wiki": [
+    "Mali Empire"
+   ]
+  },
+  {
+   "key": "almoravid",
+   "cat": "empire",
+   "title_th": "ราชวงศ์อัล-มุรอบิฏูน (โมร็อกโกและอันดาลุส)",
+   "title_en": "The Almoravids",
+   "commons": "File:Almoravids map in Tamazight.jpg",
+   "wiki": [
+    "Almoravid dynasty"
+   ]
+  },
+  {
+   "key": "canon",
+   "cat": "science",
+   "title_th": "อัล-ก็อนูน ฟิฏ-ฏิบ ของอิบนุ สีนา",
+   "title_en": "The Canon of Medicine (Ibn Sina)",
+   "commons": "File:The Canon of Medicine.jpg",
+   "wiki": [
+    "The Canon of Medicine"
+   ]
+  },
+  {
+   "key": "zahrawi",
+   "cat": "science",
+   "title_th": "อัซ-ซะฮ์รอวีย์ บิดาแห่งศัลยกรรม",
+   "title_en": "Al-Zahrawi's medical treatise",
+   "commons": "File:Al-Zahrawi's medical treatise in Shamakhi.jpg",
+   "wiki": [
+    "Al-Zahrawi",
+    "Abulcasis"
+   ]
+  },
+  {
+   "key": "alhambra",
+   "cat": "place",
+   "title_th": "พระราชวังอัล-หัมรออ์ (กรานาดา)",
+   "title_en": "The Alhambra, Granada",
+   "commons": "File:Court of the Lions, Alhambra de Granada (Spain).jpg",
+   "wiki": [
+    "Alhambra"
+   ]
+  },
+  {
+   "key": "kairouan",
+   "cat": "place",
+   "title_th": "มัสยิดใหญ่แห่งก็อยรอวาน (ตูนิเซีย)",
+   "title_en": "Great Mosque of Kairouan",
+   "commons": "File:Great Mosque of Kairouan courtyard.jpg",
+   "wiki": [
+    "Great Mosque of Kairouan"
+   ]
+  },
+  {
+   "key": "djenne",
+   "cat": "place",
+   "title_th": "มัสยิดใหญ่แห่งเจนเน (มาลี)",
+   "title_en": "Great Mosque of Djenné",
+   "commons": "File:Djenne great mud mosque.jpg",
+   "wiki": [
+    "Great Mosque of Djenné"
+   ]
+  },
+  {
+   "key": "cordoba",
+   "cat": "place",
+   "title_th": "มัสยิดใหญ่แห่งกอร์โดบา",
+   "title_en": "Mosque–Cathedral of Córdoba",
+   "commons": "File:Columns - La Mezquita - Córdoba.JPG",
+   "wiki": [
+    "Mosque–Cathedral of Córdoba"
+   ]
+  },
+  {
+   "key": "samarkand",
+   "cat": "city",
+   "title_th": "เมืองซามาร์คันด์ (เรจิสถาน)",
+   "title_en": "Registan, Samarkand",
+   "search": "Registan Samarkand madrasa",
+   "wiki": [
+    "Registan"
+   ]
+  },
+  {
+   "key": "isfahan",
+   "cat": "city",
+   "title_th": "มัสยิดชาห์ อิสฟาฮาน (อิหร่าน)",
+   "title_en": "Shah Mosque, Isfahan",
+   "search": "Shah Mosque Isfahan Iran",
+   "wiki": [
+    "Shah Mosque"
+   ]
+  },
+  {
+   "key": "taj",
+   "cat": "empire",
+   "title_th": "ทัชมาฮาล (ราชวงศ์โมกุล อินเดีย)",
+   "title_en": "Taj Mahal (Mughal Empire)",
+   "search": "Taj Mahal Agra",
+   "wiki": [
+    "Taj Mahal"
+   ]
+  },
+  {
+   "key": "qutb",
+   "cat": "empire",
+   "title_th": "กุตุบมีนาร์ (รัฐสุลต่านเดลี อินเดีย)",
+   "title_en": "Qutb Minar (Delhi Sultanate)",
+   "search": "Qutb Minar Delhi",
+   "wiki": [
+    "Qutb Minar"
+   ]
+  },
+  {
+   "key": "badshahi",
+   "cat": "empire",
+   "title_th": "มัสยิดบาดชาฮี (ละฮอร์ ปากีสถาน)",
+   "title_en": "Badshahi Mosque, Lahore",
+   "search": "Badshahi Mosque Lahore",
+   "wiki": [
+    "Badshahi Mosque"
+   ]
+  },
+  {
+   "key": "jam",
+   "cat": "city",
+   "title_th": "หออะซานแห่งญาม (อัฟกานิสถาน)",
+   "title_en": "Minaret of Jam, Afghanistan",
+   "search": "Minaret of Jam Afghanistan",
+   "wiki": [
+    "Minaret of Jam"
+   ]
+  },
+  {
+   "key": "mazar",
+   "cat": "city",
+   "title_th": "มัสยิดสีน้ำเงินแห่งมะซาร์อีชารีฟ (อัฟกานิสถาน)",
+   "title_en": "Blue Mosque, Mazar-i-Sharif",
+   "search": "Shrine of Hazrat Ali Mazar-i-Sharif",
+   "wiki": [
+    "Shrine of Hazrat Ali"
+   ]
+  },
+  {
+   "key": "sulaymaniye",
+   "cat": "city",
+   "title_th": "มัสยิดสุไลมานิเยห์ (อิสตันบูล) ผลงานสถาปนิกซินาน",
+   "title_en": "Süleymaniye Mosque, Istanbul",
+   "search": "Suleymaniye Mosque Istanbul",
+   "wiki": [
+    "Süleymaniye Mosque"
+   ]
+  },
+  {
+   "key": "qarawiyyin",
+   "cat": "science",
+   "title_th": "มหาวิทยาลัยอัล-ก็อรอวียีน (ฟาส โมร็อกโก) ก่อตั้งโดยฟาติมะฮ์ อัล-ฟิฮ์รียะฮ์",
+   "title_en": "University of al-Qarawiyyin, Fez",
+   "search": "Al-Qarawiyyin Mosque Fez courtyard",
+   "wiki": [
+    "University of al-Qarawiyyin"
+   ]
+  },
+  {
+   "key": "azhar",
+   "cat": "science",
+   "title_th": "มัสยิดและมหาวิทยาลัยอัล-อัซฮัร (ไคโร)",
+   "title_en": "Al-Azhar Mosque, Cairo",
+   "search": "Al-Azhar Mosque Cairo",
+   "wiki": [
+    "Al-Azhar Mosque"
+   ]
+  },
+  {
+   "key": "sankore",
+   "cat": "city",
+   "title_th": "มัสยิดซังโกเร (ทิมบักตู มาลี) ศูนย์กลางวิชาการ",
+   "title_en": "Sankore Mosque, Timbuktu",
+   "search": "Sankore Mosque Timbuktu",
+   "wiki": [
+    "Sankore Madrasah",
+    "Sankoré Madrasah"
+   ]
+  },
+  {
+   "key": "koutoubia",
+   "cat": "empire",
+   "title_th": "มัสยิดกุตุบิยะฮ์ (มาร์ราเกช โมร็อกโก ยุคอัล-มุวะหิดูน)",
+   "title_en": "Koutoubia Mosque, Marrakesh",
+   "search": "Koutoubia Mosque Marrakesh",
+   "wiki": [
+    "Koutoubia"
+   ]
+  },
+  {
+   "key": "kruese",
+   "cat": "thai",
+   "title_th": "มัสยิดกรือเซะ (ปัตตานี)",
+   "title_en": "Krue Se Mosque, Pattani",
+   "search": "Krue Se Mosque Pattani",
+   "wiki": [
+    "Krue Se Mosque"
+   ]
+  },
+  {
+   "key": "jazari",
+   "cat": "science",
+   "title_th": "อัล-ญะซะรีย์ นักประดิษฐ์เครื่องกลยุคทอง",
+   "title_en": "Al-Jazari's mechanical devices",
+   "search": "Al-Jazari Book of Knowledge of Ingenious Mechanical Devices",
+   "wiki": [
+    "Ismail al-Jazari",
+    "Al-Jazari"
+   ]
+  },
+  {
+   "key": "idrisi",
+   "cat": "science",
+   "title_th": "แผนที่โลกของอัล-อิดรีซีย์ (ค.ศ. 1154)",
+   "title_en": "Al-Idrisi's world map",
+   "search": "Tabula Rogeriana al-Idrisi map",
+   "wiki": [
+    "Tabula Rogeriana"
+   ]
+  },
+  {
+   "key": "astrolabe",
+   "cat": "science",
+   "title_th": "แอสโตรเลบ เครื่องมือดาราศาสตร์ยุคทอง",
+   "title_en": "Islamic astrolabe",
+   "search": "Islamic astrolabe",
+   "wiki": [
+    "Astrolabe"
+   ]
+  },
+  {
+   "key": "muqaddimah",
+   "cat": "science",
+   "title_th": "อิบนุ เคาะลดูน และงาน อัล-มุก็อดดิมะฮ์",
+   "title_en": "Ibn Khaldun's Muqaddimah",
+   "search": "Ibn Khaldun Muqaddimah manuscript",
+   "wiki": [
+    "Muqaddimah"
+   ]
+  },
+  {
+   "key": "khwarizmi",
+   "cat": "science",
+   "title_th": "อัล-ควาริซมี ผู้วางรากพีชคณิต",
+   "title_en": "Al-Khwarizmi and algebra",
+   "search": "Al-Khwarizmi algebra",
+   "wiki": [
+    "Muhammad ibn Musa al-Khwarizmi",
+    "Al-Khwarizmi"
+   ]
+  },
+  {
+   "key": "optics",
+   "cat": "science",
+   "title_th": "อิบนุ อัล-ฮัยซัม และวิชาทัศนศาสตร์",
+   "title_en": "Ibn al-Haytham's optics",
+   "search": "Ibn al-Haytham optics camera obscura",
+   "wiki": [
+    "Ibn al-Haytham"
+   ]
+  },
+  {
+   "key": "battuta",
+   "cat": "science",
+   "title_th": "อิบนุ บัตตูเตาะฮ์ นักเดินทางผู้ยิ่งใหญ่",
+   "title_en": "Ibn Battuta's travels",
+   "search": "Ibn Battuta travels map",
+   "wiki": [
+    "Ibn Battuta"
+   ]
+  },
+  {
+   "key": "kufic",
+   "cat": "science",
+   "title_th": "ต้นฉบับอัลกุรอานอักษรกูฟี",
+   "title_en": "Kufic Qur'an manuscript",
+   "search": "Kufic Quran manuscript",
+   "wiki": [
+    "Kufic"
+   ]
+  },
+  {
+   "key": "abbasid",
+   "cat": "empire",
+   "title_th": "ราชวงศ์อับบาซียะฮ์ (แผนที่)",
+   "title_en": "The Abbasid Caliphate",
+   "search": "Abbasid Caliphate map",
+   "wiki": [
+    "Abbasid Caliphate"
+   ]
+  },
+  {
+   "key": "umayyadmap",
+   "cat": "empire",
+   "title_th": "ราชวงศ์อุมัยยะฮ์ (แผนที่)",
+   "title_en": "The Umayyad Caliphate",
+   "search": "Umayyad Caliphate map",
+   "wiki": [
+    "Umayyad Caliphate"
+   ]
+  },
+  {
+   "key": "mughal",
+   "cat": "empire",
+   "title_th": "จักรวรรดิโมกุล (แผนที่)",
+   "title_en": "The Mughal Empire",
+   "search": "Mughal Empire map",
+   "wiki": [
+    "Mughal Empire"
+   ]
+  },
+  {
+   "key": "songhai",
+   "cat": "empire",
+   "title_th": "จักรวรรดิซองเฮย์ (แผนที่)",
+   "title_en": "The Songhai Empire",
+   "search": "Songhai Empire map",
+   "wiki": [
+    "Songhai Empire"
+   ]
+  }
+ ]
+}

@@ -7,9 +7,9 @@ import { PageTitle, Screen, Surface, T, TAB_SPACE } from "@/components/ui";
 import { useTheme } from "@/theme/ThemeProvider";
 
 // แท็บ "ทดสอบ" (ห้ามใช้คำว่า "เล่น" — ui-v2-brief.md) แบ่งหมวดจากทะเบียน (core/games.ts) — เพิ่มรายการใหม่ไม่ต้องแก้ไฟล์นี้
-const ROUTE: Record<string, string> = { quiz: "/quiz", flashcard: "/cards", puzzle: "/puzzle" };
-const ICON: Record<string, keyof typeof Ionicons.glyphMap> = { quiz: "checkbox-outline", flashcard: "albums-outline", puzzle: "grid-outline", crossword: "apps-outline" };
-const SUB: Record<string, string> = { quiz: "10 ข้อ · 3 ระดับ", flashcard: "ใบ้คำศัพท์ ลองแปลเอง แล้วดูเฉลย · ฝึกฟังและออกเสียง", puzzle: "ต่อภาพกิจกรรมทางศาสนา แล้วอ่านหะดีษสั้น" };
+const ROUTE: Record<string, string> = { quiz: "/quiz", flashcard: "/cards", puzzle: "/puzzle", spotdiff: "/spotdiff" };
+const ICON: Record<string, keyof typeof Ionicons.glyphMap> = { quiz: "checkbox-outline", flashcard: "albums-outline", puzzle: "grid-outline", spotdiff: "search-outline", crossword: "apps-outline" };
+const SUB: Record<string, string> = { quiz: "10 ข้อ · 3 ระดับ", flashcard: "ใบ้คำศัพท์ ลองแปลเอง แล้วดูเฉลย · ฝึกฟังและออกเสียง", puzzle: "ต่อภาพประวัติศาสตร์อิสลาม แบบสลับช่องหรือจิ๊กซอว์", spotdiff: "หาจุดที่ภาพสองใบต่างกัน แล้วอ่านเรื่องราวของภาพ" };
 
 export default function TestTab() {
   const router = useRouter();

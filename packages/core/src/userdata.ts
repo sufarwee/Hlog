@@ -4,6 +4,7 @@ import { syncIds } from "./sync";
 import { newCard, review, dueCards, type SrsAnswer, type SrsState } from "./srs";
 import { normalizeSlots, type Slot, type SlotLabel } from "./notify";
 import { makeUuid } from "./words";
+import { award, type PointReason, type Today } from "./points";
 
 export interface Exec {
   all(sql: string, params?: unknown[]): Promise<any[]>;
@@ -18,6 +19,7 @@ CREATE TABLE IF NOT EXISTS slots (id TEXT PRIMARY KEY, slot_no INTEGER NOT NULL,
 CREATE TABLE IF NOT EXISTS progress (id TEXT PRIMARY KEY, game TEXT NOT NULL, level_id TEXT NOT NULL, score INTEGER NOT NULL DEFAULT 0, best INTEGER NOT NULL DEFAULT 0, stars INTEGER NOT NULL DEFAULT 0, plays INTEGER NOT NULL DEFAULT 0, completed_at INTEGER, updated_at INTEGER NOT NULL, deleted_at INTEGER, dirty INTEGER NOT NULL DEFAULT 1);
 CREATE TABLE IF NOT EXISTS highlights (id TEXT PRIMARY KEY, hadith_id INTEGER NOT NULL, lang TEXT NOT NULL, w_from INTEGER NOT NULL, w_to INTEGER NOT NULL, quote TEXT NOT NULL, note TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, deleted_at INTEGER, dirty INTEGER NOT NULL DEFAULT 1);
 CREATE TABLE IF NOT EXISTS reels (id TEXT PRIMARY KEY, hadith_id INTEGER NOT NULL, slide INTEGER NOT NULL, lang TEXT NOT NULL, text TEXT NOT NULL, note TEXT, drawing TEXT, created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, deleted_at INTEGER, dirty INTEGER NOT NULL DEFAULT 1);
+CREATE TABLE IF NOT EXISTS points (id TEXT PRIMARY KEY, day INTEGER NOT NULL, reason TEXT NOT NULL, ref TEXT NOT NULL, delta INTEGER NOT NULL, created_at INTEGER NOT NULL, dirty INTEGER NOT NULL DEFAULT 1);
 CREATE TABLE IF NOT EXISTS events (id TEXT PRIMARY KEY, type TEXT NOT NULL, ref_id TEXT, meta TEXT, at INTEGER NOT NULL, dirty INTEGER NOT NULL DEFAULT 1);
 `;
 /** ประเภทเหตุการณ์ที่ "มีค่า" — นับเพื่อเชิญ login แบบเบา (shouldPromptLogin) */
@@ -114,6 +116,25 @@ export async function createUserData(db: Exec, opts: { now?: () => number; uuid?
   const listReels = async (): Promise<ReelRow[]> => (await db.all("SELECT * FROM reels WHERE deleted_at IS NULL ORDER BY updated_at DESC")).map(reel);
   async function removeReel(hadithId: number, slide: number) { const t = now(); await db.run("UPDATE reels SET deleted_at = ?, updated_at = ?, dirty = 1 WHERE id = ?", [t, t, reelId(hadithId, slide)]); }
 
+  // ---------- แต้มสะสม (กติกา+เพดานรายวันใน core/points.ts) ----------
+  async function todayPoints(day: number): Promise<Today> {
+    const rows = await db.all("SELECT reason, SUM(delta) s FROM points WHERE day = ? GROUP BY reason", [day]);
+    const byReason: Today["byReason"] = {}; let total = 0;
+    for (const r of rows) { byReason[r.reason as PointReason] = r.s; total += r.s; }
+    return { total, byReason };
+  }
+  /** ให้แต้ม: ref = เนื้อหาที่ทำ (เช่น รหัสภาพ/หะดีษ) · กิจกรรมแบบ unique ได้ครั้งเดียวต่อ (กิจกรรม+ref)/วัน · คืนแต้มที่ได้จริง (0 = เต็มเพดานหรือทำซ้ำ) */
+  async function addPoints(reason: PointReason, ref: string, day: number, stars = 0): Promise<number> {
+    const id = `p${day}:${reason}:${ref}`;
+    if ((await db.all("SELECT 1 x FROM points WHERE id = ?", [id])).length) return 0;       // ทำซ้ำวันเดียวกัน
+    const got = award(reason, await todayPoints(day), stars);
+    if (got <= 0) return 0;
+    await db.run("INSERT INTO points (id,day,reason,ref,delta,created_at) VALUES (?,?,?,?,?,?)", [reason === "quiz" ? `${id}:${uuid()}` : id, day, reason, ref, got, now()]);
+    await event("points", reason, { got });
+    return got;
+  }
+  const pointsTotal = async (): Promise<number> => (await db.all("SELECT COALESCE(SUM(delta),0) s FROM points"))[0].s as number;
+
   // ---------- บัตรทบทวนหะดีษ (SRS) ----------
   const card = (r: any): CardRow => ({ id: r.id, hadithId: r.hadith_id, interval: r.srs_interval, ease: r.srs_ease, reps: r.srs_reps, due: r.srs_due });
   async function addCard(hadithId: number, today: number) {
@@ -152,22 +173,22 @@ export async function createUserData(db: Exec, opts: { now?: () => number; uuid?
   }
 
   // ---------- คะแนนเกม ----------
-  async function recordResult(game: "quiz" | "puzzle" | "flashcard", levelId: string, score: number, stars: number) {
+  async function recordResult(game: "quiz" | "puzzle" | "flashcard" | "spotdiff", levelId: string, score: number, stars: number) {
     const id = syncIds.progress(game, levelId), t = now();
     await db.run(`INSERT INTO progress (id,game,level_id,score,best,stars,plays,completed_at,updated_at) VALUES (?,?,?,?,?,?,1,?,?)
       ON CONFLICT(id) DO UPDATE SET score=excluded.score, best=MAX(best, excluded.score), stars=MAX(stars, excluded.stars), plays=plays+1, completed_at=excluded.completed_at, updated_at=excluded.updated_at, deleted_at=NULL, dirty=1`,
       [id, game, levelId, score, score, stars, t, t]);
-    await event(game === "quiz" ? "quiz_done" : game === "puzzle" ? "puzzle_done" : "flashcard_done", levelId, { score, stars });
+    await event(game === "quiz" ? "quiz_done" : game === "puzzle" ? "puzzle_done" : game === "spotdiff" ? "spotdiff_done" : "flashcard_done", levelId, { score, stars });
   }
   const getProgress = async (game?: string): Promise<ProgressRow[]> =>
     (await db.all(`SELECT * FROM progress WHERE deleted_at IS NULL ${game ? "AND game = ?" : ""}`, game ? [game] : [])).map((r) => ({ id: r.id, game: r.game, levelId: r.level_id, score: r.score, best: r.best, stars: r.stars, plays: r.plays }));
 
   // ---------- เตรียม sync (ใช้ตอนทำ client sync) ----------
   async function dirtyCount() {
-    let n = 0; for (const t of ["folders", "bookmarks", "cards", "slots", "progress", "highlights", "reels", "events"]) n += (await db.all(`SELECT COUNT(*) n FROM ${t} WHERE dirty = 1`))[0].n; return n;
+    let n = 0; for (const t of ["folders", "bookmarks", "cards", "slots", "progress", "highlights", "reels", "points", "events"]) n += (await db.all(`SELECT COUNT(*) n FROM ${t} WHERE dirty = 1`))[0].n; return n;
   }
 
   return { event, valuableActions, isBookmarked, toggleBookmark, listBookmarks, setNote, moveBookmark, createFolder, listFolders, deleteFolder,
-    addHighlight, listHighlights, listAllHighlights, setHighlightNote, removeHighlight, saveReel, getReel, listReels, removeReel, addCard, hasCard, listCards, dueToday, reviewCard, removeCard, getSlots, saveSlots, recordResult, getProgress, dirtyCount };
+    addHighlight, listHighlights, listAllHighlights, setHighlightNote, removeHighlight, saveReel, getReel, listReels, removeReel, addPoints, todayPoints, pointsTotal, addCard, hasCard, listCards, dueToday, reviewCard, removeCard, getSlots, saveSlots, recordResult, getProgress, dirtyCount };
 }
 export type UserData = Awaited<ReturnType<typeof createUserData>>;
