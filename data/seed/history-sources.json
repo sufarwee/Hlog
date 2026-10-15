@@ -32,16 +32,6 @@
    ]
   },
   {
-   "key": "kaaba",
-   "cat": "place",
-   "title_th": "กะอ์บะฮ์ (มักกะฮ์)",
-   "title_en": "The Kaaba, Mecca",
-   "commons": "File:Kaaba, Masjid Al-Haram, Mecca, Saudi Arabia - panoramio.jpg",
-   "wiki": [
-    "Kaaba"
-   ]
-  },
-  {
    "key": "deadsea",
    "cat": "quran",
    "title_th": "ทะเลเดดซี",
@@ -138,7 +128,7 @@
    "cat": "place",
    "title_th": "มัสยิดใหญ่แห่งเจนเน (มาลี)",
    "title_en": "Great Mosque of Djenné",
-   "commons": "File:Djenne great mud mosque.jpg",
+   "commons": "File:The Great Mosque of Djenné in Mali is the largest mud brick building in the world. (32931594225).jpg",
    "wiki": [
     "Great Mosque of Djenné"
    ]
@@ -256,13 +246,12 @@
   {
    "key": "sankore",
    "cat": "city",
-   "title_th": "มัสยิดซังโกเร (ทิมบักตู มาลี) ศูนย์กลางวิชาการ",
-   "title_en": "Sankore Mosque, Timbuktu",
-   "search": "Sankore Mosque Timbuktu",
+   "title_th": "มัสยิดญิงกาเรเบอร์ (ทิมบักตู มาลี) ศูนย์กลางวิชาการ",
+   "title_en": "Djinguereber Mosque, Timbuktu",
    "wiki": [
-    "Sankore Madrasah",
-    "Sankoré Madrasah"
-   ]
+    "Djinguereber Mosque"
+   ],
+   "commons": "File:Djinguereber in Timbuktu.jpg"
   },
   {
    "key": "koutoubia",
@@ -377,16 +366,6 @@
    ]
   },
   {
-   "key": "umayyadmap",
-   "cat": "empire",
-   "title_th": "ราชวงศ์อุมัยยะฮ์ (แผนที่)",
-   "title_en": "The Umayyad Caliphate",
-   "search": "Umayyad Caliphate map",
-   "wiki": [
-    "Umayyad Caliphate"
-   ]
-  },
-  {
    "key": "mughal",
    "cat": "empire",
    "title_th": "จักรวรรดิโมกุล (แผนที่)",
@@ -401,10 +380,10 @@
    "cat": "empire",
    "title_th": "จักรวรรดิซองเฮย์ (แผนที่)",
    "title_en": "The Songhai Empire",
-   "search": "Songhai Empire map",
    "wiki": [
     "Songhai Empire"
-   ]
+   ],
+   "commons": "File:SONGHAI empire map.PNG"
   }
  ]
 }

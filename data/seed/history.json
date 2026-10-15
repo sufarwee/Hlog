@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-14T21:46:33.736Z",
+ "updated": "2026-10-15T03:01:24.597Z",
  "items": [
   {
    "key": "nabawi",
@@ -70,30 +70,6 @@
     "title": "โดมแห่งศิลา",
     "extract": "โดมแห่งศิลา เป็นศาสนสถานของศาสนาอิสลามที่เป็นที่ตั้งของศิลาฤกษ์, เป็นสถานที่ศักดิ์สิทธิ์ที่สุดของศาสนายูดาห์ และเป็นสิ่งก่อสร้างที่เด่นที่สุดบนเนินพระวิหารในกรุงเยรูซาเลม โดมทองสร้างเสร็จในปี ค.ศ. 691 ซึ่งทำให้เป็นสิ่งก่อสร้างของอิสลามที่เก่าที่สุดในโลก",
     "url": "https://th.wikipedia.org/wiki/%E0%B9%82%E0%B8%94%E0%B8%A1%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%B2",
-    "license": "CC BY-SA 4.0"
-   }
-  },
-  {
-   "key": "kaaba",
-   "cat": "place",
-   "title_th": "กะอ์บะฮ์ (มักกะฮ์)",
-   "title_en": "The Kaaba, Mecca",
-   "image": {
-    "file": "File:Kaaba, Masjid Al-Haram, Mecca, Saudi Arabia - panoramio.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "author": "GusJuned",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Kaaba,_Masjid_Al-Haram,_Mecca,_Saudi_Arabia_-_panoramio.jpg",
-    "orig_size": [
-     5616,
-     3744
-    ]
-   },
-   "text": {
-    "lang": "th",
-    "title": "กะอ์บะฮ์",
-    "extract": "กะอ์บะฮ์ บางครั้งเรียกเป็น อัลกะอ์บะตุลมุชัรเราะฟะฮ์ เป็นอาคารหินที่ใจกลางมัสยิดอัลฮะรอม มัสยิดที่สำคัญที่สุดและสถานที่ศักดิ์สิทธิ์ในศาสนาอิสลาม ที่มักกะฮ์ ประเทศซาอุดีอาระเบีย มุสลิมถือว่าเป็น บัยตุลลอฮ์ และเป็นกิบลัต สำหรับมุสลิมทั่วโลก โครงสร้างปัจจุบันสร้างขึ้นหลังอาคารเดิมถูกเพลิงไหม้ทำลายในช่วงการล้อมมักกะฮ์โดยฝ่ายอุมัยยะฮ์ใน ค.ศ. 683",
-    "url": "https://th.wikipedia.org/wiki/%E0%B8%81%E0%B8%B0%E0%B8%AD%E0%B9%8C%E0%B8%9A%E0%B8%B0%E0%B8%AE%E0%B9%8C",
     "license": "CC BY-SA 4.0"
    }
   },
@@ -319,14 +295,14 @@
    "title_th": "มัสยิดใหญ่แห่งเจนเน (มาลี)",
    "title_en": "Great Mosque of Djenné",
    "image": {
-    "file": "File:Djenne great mud mosque.jpg",
-    "license": "CC BY-SA 3.0",
-    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "author": "Ruud Zwart",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Djenne_great_mud_mosque.jpg",
+    "file": "File:The Great Mosque of Djenné in Mali is the largest mud brick building in the world. (32931594225).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "author": "Ralf Steinberger from Northern Italy and Berlin",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_Mosque_of_Djenn%C3%A9_in_Mali_is_the_largest_mud_brick_building_in_the_world._(32931594225).jpg",
     "orig_size": [
-     2048,
-     1362
+     3008,
+     2000
     ]
    },
    "text": {
@@ -526,6 +502,366 @@
     "title": "ฮัซรัต อะลี มะซาร์",
     "extract": "ฮัซรัต อะลี มะซาร์ หรือ มัสยิดสีน้ำเงิน เป็นมัสยิดในมะซารีชารีฟ จังหวัดบัลฆ์ ประเทศอัฟกานิสถาน ซึ่งชาวมุสลิมซุนนีเชื่อว่าเป็นที่ตั้งของสุสานของฮัซรัต อะลี อิบน์ อะบี ฏอลิบ ซึ่งชาวซุนนีเชื่อว่าเป็นเคาะลิฟที่ถูกต้ององค์ที่สี่ ที่ซึ่งรายปีมีการเฉลิมฉลองนาวรูซซึ่งจัดในชื่อ Jahenda Bala และมีการชักธงศักดิ์สิทธิ์และศาสนิกชนจะสัมผัสธงนั้นเพื่อรับพร",
     "url": "https://th.wikipedia.org/wiki/%E0%B8%AE%E0%B8%B1%E0%B8%8B%E0%B8%A3%E0%B8%B1%E0%B8%95_%E0%B8%AD%E0%B8%B0%E0%B8%A5%E0%B8%B5_%E0%B8%A1%E0%B8%B0%E0%B8%8B%E0%B8%B2%E0%B8%A3%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "sulaymaniye",
+   "cat": "city",
+   "title_th": "มัสยิดสุไลมานิเยห์ (อิสตันบูล) ผลงานสถาปนิกซินาน",
+   "title_en": "Süleymaniye Mosque, Istanbul",
+   "image": {
+    "file": "File:Süleymaniye Mosque February 2013 01.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Arild Vågen",
+    "source_url": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniye_Mosque_February_2013_01.jpg",
+    "orig_size": [
+     6008,
+     4408
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มัสยิดซิวเลย์มานีเย",
+    "extract": "มัสยิดซิวเลย์มานีเย เป็นมัสยิดหลวงของออตโตมันที่ตั้งอยู่ในอิสตันบูลในตุรกี เป็นมัสยิดที่ใหญ่เป็นที่สองของอิสตันบูลและเป็นสิ่งก่อสร้างที่เป็นที่รู้จักกันดีที่สุดของเมืองสิ่งก่อสร้างหนึ่ง",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A7%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%99%E0%B8%B5%E0%B9%80%E0%B8%A2",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "qarawiyyin",
+   "cat": "science",
+   "title_th": "มหาวิทยาลัยอัล-ก็อรอวียีน (ฟาส โมร็อกโก) ก่อตั้งโดยฟาติมะฮ์ อัล-ฟิฮ์รียะฮ์",
+   "title_en": "University of al-Qarawiyyin, Fez",
+   "image": {
+    "file": "File:The minaret of Al-Qarawiyyin Mosque in Fez.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "RACHID BAYA",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_minaret_of_Al-Qarawiyyin_Mosque_in_Fez.jpg",
+    "orig_size": [
+     3000,
+     4000
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "University of al-Qarawiyyin",
+    "extract": "The University of al-Qarawiyyin, also written Al-Karaouine or Al Quaraouiyine, is a university located in Fez, Morocco. It was founded as a mosque by Fatima al-Fihri in 857–859 and subsequently became one of the leading spiritual and educational centers of the Islamic Golden Age. It was incorporated into Morocco's modern state university system in 1963 and officially renamed \"University of Al Quaraouiyine\" two years later. The mosque building itself is also a significant complex of historical Moroccan and Islamic architecture that features elements from many different periods of Moroccan history.",
+    "url": "https://en.wikipedia.org/wiki/University_of_al-Qarawiyyin",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "azhar",
+   "cat": "science",
+   "title_th": "มัสยิดและมหาวิทยาลัยอัล-อัซฮัร (ไคโร)",
+   "title_en": "Al-Azhar Mosque, Cairo",
+   "image": {
+    "file": "File:Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Daniel Mayer",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cairo_-_Islamic_district_-_Al_Azhar_Mosque_and_University.JPG",
+    "orig_size": [
+     2189,
+     2206
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "Al-Azhar Mosque",
+    "extract": "Al-Azhar Mosque, known in Egypt simply as al-Azhar, is a mosque in the historic Islamic core of the city of Cairo, Egypt. Commissioned as the new capital of the Fatimid Caliphate in 970 CE, it was the first mosque established in a city that eventually earned the nickname \"the City of a Thousand Minarets\". Its name is usually thought to derive from az-Zahrāʾ, a title given to Fatima, the daughter of Muhammad.",
+    "url": "https://en.wikipedia.org/wiki/Al-Azhar_Mosque",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "sankore",
+   "cat": "city",
+   "title_th": "มัสยิดญิงกาเรเบอร์ (ทิมบักตู มาลี) ศูนย์กลางวิชาการ",
+   "title_en": "Djinguereber Mosque, Timbuktu",
+   "image": {
+    "file": "File:Djinguereber in Timbuktu.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "author": "upyernoz from Haverford, USA",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Djinguereber_in_Timbuktu.jpg",
+    "orig_size": [
+     2796,
+     1804
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "Djinguereber Mosque",
+    "extract": "The Djinguereber Mosque, also known as Djingareyber or Djingarey Ber, is a famous learning center in Timbuktu, Mali. Built in 1327, it is one of three mosques associated with the historical community of scholars and students known today as the \"University of Timbuktu\". It was inscribed on the list of UNESCO World Heritage Sites in 1988.",
+    "url": "https://en.wikipedia.org/wiki/Djinguereber_Mosque",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "koutoubia",
+   "cat": "empire",
+   "title_th": "มัสยิดกุตุบิยะฮ์ (มาร์ราเกช โมร็อกโก ยุคอัล-มุวะหิดูน)",
+   "title_en": "Koutoubia Mosque, Marrakesh",
+   "image": {
+    "file": "File:Kutubiyya Mosque, Marrakesh, Morocco, 20250124 1834 7027.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "author": "Jakub Hałun",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kutubiyya_Mosque,_Marrakesh,_Morocco,_20250124_1834_7027.jpg",
+    "orig_size": [
+     3416,
+     3072
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มัสยิดอัลกุตุบียะฮ์",
+    "extract": "มัสยิดอัลกุตุบียะฮ์ เป็นมัสยิดที่ใหญ่ที่สุดในมาร์ราคิช ประเทศโมร็อกโก ตั้งอยู่ที่บริเวณฝั่งตะวันตกเฉียงใต้ของย่านอัลมะดีนะฮ์ของมาร์ราคิช ซึ่งอยู่ใกล้กับญามิอุลฟะนาอ์ และอยู่ติดกับสวนขนาดใหญ่",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%81%E0%B8%B8%E0%B8%95%E0%B8%B8%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%B0%E0%B8%AE%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "kruese",
+   "cat": "thai",
+   "title_th": "มัสยิดกรือเซะ (ปัตตานี)",
+   "title_en": "Krue Se Mosque, Pattani",
+   "image": {
+    "file": "File:มัสยิดกรือเซะ.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Amraam1",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%8B%E0%B8%B0.jpg",
+    "orig_size": [
+     1936,
+     1296
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มัสยิดกรือเซะ",
+    "extract": "มัสยิดกรือเซะ หรือ มัสยิดสุลต่านมูซัฟฟาร์ชาห์ เป็นมัสยิดเก่าแก่อายุกว่า 450 ปีในจังหวัดปัตตานี สันนิษฐานได้ว่าเป็นศาสนสถานที่สร้างขึ้นในพุทธศตวรรษที่ 22 ร่วมสมัยกรุงศรีอยุธยา มีชื่อเรียกอีกอย่างหนึ่งว่า มัสยิดปิตูกรือบัน ชื่อนี้เรียกตามรูปทรงของประตูมัสยิด ซึ่งมีลักษณะเป็นวงโค้งแหลมแบบกอทิกของชาวยุโรป และแบบสถาปัตยกรรมของชาวตะวันออกกลาง",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B1%E0%B8%AA%E0%B8%A2%E0%B8%B4%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%8B%E0%B8%B0",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "jazari",
+   "cat": "science",
+   "title_th": "อัล-ญะซะรีย์ นักประดิษฐ์เครื่องกลยุคทอง",
+   "title_en": "Al-Jazari's mechanical devices",
+   "image": {
+    "file": "File:\"The Elephant Clock\", Folio from a Book of the Knowledge of Ingenious Mechanical Devices by al-Jazari MET DP234075.jpg",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "author": "al-Jazari",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%22The_Elephant_Clock%22,_Folio_from_a_Book_of_the_Knowledge_of_Ingenious_Mechanical_Devices_by_al-Jazari_MET_DP234075.jpg",
+    "orig_size": [
+     2522,
+     3596
+    ]
+   },
+   "text": {
+    "lang": "en",
+    "title": "Ismail al-Jazari",
+    "extract": "Badīʿ az-Zaman Abu l-ʿIzz ibn Ismāʿīl ibn ar-Razāz al-Jazarī was a polymath, scholar, inventor, mechanical engineer, artisan and artist from the Jazira in Mesopotamia of the Artuqid period. He is best known for writing The Book of Knowledge of Ingenious Mechanical Devices in 1206, where he described 50 mechanical devices, along with instructions on how to construct them. One of his more famous inventions is the elephant clock. He has been described as the \"father of robotics\" and modern day engineering.",
+    "url": "https://en.wikipedia.org/wiki/Ismail_al-Jazari",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "idrisi",
+   "cat": "science",
+   "title_th": "แผนที่โลกของอัล-อิดรีซีย์ (ค.ศ. 1154)",
+   "title_en": "Al-Idrisi's world map",
+   "image": {
+    "file": "File:Tabula Rogeriana 1929 copy by Konrad Miller.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "author": "Konrad Miller",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tabula_Rogeriana_1929_copy_by_Konrad_Miller.jpg",
+    "orig_size": [
+     12999,
+     5958
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "ตาบุลารอเกริอานา",
+    "extract": "นุซฮะตุลมุชตากฟีอิคติรอกิลอาฟาก ซึ่งเป็นรู้จักกันในโลกตะวันตกว่า ตาบุลารอเกริอานา เป็นงานบรรยายเกี่ยวกับโลกและแผนที่โลกที่จัดทำโดยมุฮัมมัด อัลอิดรีซี นักภูมิศาสตร์ชาวอาหรับ ใน ค.ศ. 1154 อัลอิดรีซีจัดทำคำบรรยายและภาพประกอบของแผนที่เป็นเวลา 15 ปี ในราชสำนักของรอเจอร์ที่ 2 กษัตริย์นอร์มัน ซึ่งมีรับสั่งให้ผลิตงานชิ้นนี้เมื่อประมาณ ค.ศ. 1138",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%95%E0%B8%B2%E0%B8%9A%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B9%80%E0%B8%81%E0%B8%A3%E0%B8%B4%E0%B8%AD%E0%B8%B2%E0%B8%99%E0%B8%B2",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "astrolabe",
+   "cat": "science",
+   "title_th": "แอสโตรเลบ เครื่องมือดาราศาสตร์ยุคทอง",
+   "title_en": "Islamic astrolabe",
+   "image": {
+    "file": "File:Astrolabe planisférique.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Astrolabe_planisf%C3%A9rique.jpg",
+    "orig_size": [
+     1200,
+     1721
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "แอสโตรเลบ",
+    "extract": "แอสโตรเลบ เป็นอุปกรณ์ทางดาราศาสตร์ซึ่งมีมาตั้งแต่ยุคโบราณ ทำหน้าที่เป็นแผนที่ดาวและแบบจำลองทางกายภาพของวัตถุท้องฟ้าที่สามารถมองเห็นได้ แอสโตรเลบมีการใช้งานในฐานะเครื่องวัดมุมยก (inclinometer) อย่างละเอียดและเครื่องมือคำนวณแบบแอนะล็อกที่สามารถแก้ปัญหาปัญหาทางดาราศาสตร์ได้หลายหลายประเภท แอสโตรเลบรูปแบบที่เรียบง่ายที่สุดเป็นแผ่นโลหะที่มีแบบรูปของเส้นลวด รอยตัด และรูพรุน ซึ่งทำให้ผู้ใช้สามารถคำนวณตำแหน่งทางดาราศาสตร์ได้อย่างแม่นยำ แอสโตรเลบสามารถใช้วัดระดับความสูงเชิงมุมของวัตถุท้องฟ้าเหนือเส้นขอบฟ้าทั้งในเวลากลางวันและเวลากลางคืน สามารถใช้ระบุดาวฤกษ์หรือดาวเคราะห์ เพื่อกำหนดละติจูดในท้องถิ่นโดยให้เวลาท้องถิ่น (หรือในทางกลับกันคือกำหนดเวลาท้องถิ่นโดยให้ละติจูด) เพื่อสำรวจหรือเพื่อการสามเหลี่ยม (triangulation) แอสโตรเลบถูกใช้ในสมัยคลาสสิก, ยุคทองของอิสลาม, ยุคกลางของยุโรป และยุคแห่งการสำรวจด้วยความมุ่งหมายทั้งหมดนี้",
+    "url": "https://th.wikipedia.org/wiki/%E0%B9%81%E0%B8%AD%E0%B8%AA%E0%B9%82%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%A5%E0%B8%9A",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "khwarizmi",
+   "cat": "science",
+   "title_th": "อัล-ควาริซมี ผู้วางรากพีชคณิต",
+   "title_en": "Al-Khwarizmi and algebra",
+   "image": {
+    "file": "File:Al-Khwarizmi, Handbuch der Arithmetik, Algebra und Geometrie, Ms. Ham. 692, 15th cent., f. 36r.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "author": "Al-Khwarizmi",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Al-Khwarizmi,_Handbuch_der_Arithmetik,_Algebra_und_Geometrie,_Ms._Ham._692,_15th_cent.,_f._36r.jpg",
+    "orig_size": [
+     1879,
+     2631
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "มุฮัมมัด อิบน์ มูซา อัลเคาะวาริซมี",
+    "extract": "มุฮัมมัด อิบน์ มูซา อัลเคาะวาริซมี หรือ โมแฮมแมด เบน มูซอ ฆวอแรซมี เป็นนักวิทยาศาสตร์ นักคณิตศาสตร์ นักดาราศาสตร์ นักโหราศาสตร์ นักภูมิศาสตร์ อีกทั้งยังเป็นนักเขียนและนักแปล",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A1%E0%B8%B8%E0%B8%AE%E0%B8%B1%E0%B8%A1%E0%B8%A1%E0%B8%B1%E0%B8%94_%E0%B8%AD%E0%B8%B4%E0%B8%9A%E0%B8%99%E0%B9%8C_%E0%B8%A1%E0%B8%B9%E0%B8%8B%E0%B8%B2_%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B9%80%E0%B8%84%E0%B8%B2%E0%B8%B0%E0%B8%A7%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B8%8B%E0%B8%A1%E0%B8%B5",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "battuta",
+   "cat": "science",
+   "title_th": "อิบนุ บัตตูเตาะฮ์ นักเดินทางผู้ยิ่งใหญ่",
+   "title_en": "Ibn Battuta's travels",
+   "image": {
+    "file": "File:TIB V1 D094 Ibn Battuta's Itinerary In Syria.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "author": "Ibn Battuta",
+    "source_url": "https://commons.wikimedia.org/wiki/File:TIB_V1_D094_Ibn_Battuta%27s_Itinerary_In_Syria.jpg",
+    "orig_size": [
+     2361,
+     3410
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "อิบน์ บัฏฏูเฏาะฮ์",
+    "extract": "อิบน์ บัฏฏูเฏาะฮ์ เป็นนักเดินทาง นักสำรวจ และนักวิชาการจากอัลมัฆริบ ตลอดช่วงระยะเวลาสามสิบปี ตั้งแต่ ค.ศ. 1325 ถึง 1354 อิบน์ บัฏฏูเฏาะฮ์เดินทางไปยังแอฟริกาส่วนใหญ่ ตะวันออกกลาง เอเชีย และคาบสมุทรไอบีเรีย ในช่วงใกล้วาระสุดท้าย เขาเขียนบันทึกเรื่องราวการเดินทางของตนเองที่มีชื่อว่า \"ของขวัญสำหรับผู้ที่ใคร่ครวญถึงความมหัศจรรย์ของตัวเมืองและความพิศวงของการเดินทาง\" แต่รู้จักกันทั่วไปในชื่อ \"อัรริห์ละฮ์\"",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B4%E0%B8%9A%E0%B8%99%E0%B9%8C_%E0%B8%9A%E0%B8%B1%E0%B8%8F%E0%B8%8F%E0%B8%B9%E0%B9%80%E0%B8%8F%E0%B8%B2%E0%B8%B0%E0%B8%AE%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "kufic",
+   "cat": "science",
+   "title_th": "ต้นฉบับอัลกุรอานอักษรกูฟี",
+   "title_en": "Kufic Qur'an manuscript",
+   "image": {
+    "file": "File:Samarkand Kufic Quran, 1905 (2022-07-05) 03.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Vyacheslav Kirillin",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Samarkand_Kufic_Quran,_1905_(2022-07-05)_03.jpg",
+    "orig_size": [
+     5152,
+     3864
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "กูฟีย์",
+    "extract": "อักษรกูฟีย์ หรือ อักษรคูฟิกฮ์ เป็นรูปแบบหนึ่งของอักษรอาหรับที่ได้รับความนิยมตั้งแต่ยุคเริ่มแรกในฐานะอักษรที่นิยมใช้ในการคัดลอกอัลกุรอานและเพื่อการตกแต่งทางสถาปัตยกรรม และในเวลาต่อมาได้กลายเป็นรูปแบบอ้างอิงและรูปแรกเริ่ม (archetype) ของอักษรอาหรับอีกจำนวนมาก กูฟีย์พัฒนามาจากอักษรนาบาเตียนอิรักจากเมืองกูฟา ชื่อเมืองกูฟานี้เป็นที่มาของชื่อเรียกอักษรกูฟีย์ หรือกูฟิกในภาษาอังกฤษ ลักษณะหลักของอักษรกูฟีย์คือการเรียงในแนวนอน, รูปอักษรเป็นเส้นตรง และประกอบด้วยมุมแหลม กูฟีย์ยังสามารถแบ่งออกเป็นชนิดย่อย ๆ ได้อีก ตามลักษณะการคัดอักษรวิจิตร",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%81%E0%B8%B9%E0%B8%9F%E0%B8%B5%E0%B8%A2%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "abbasid",
+   "cat": "empire",
+   "title_th": "ราชวงศ์อับบาซียะฮ์ (แผนที่)",
+   "title_en": "The Abbasid Caliphate",
+   "image": {
+    "file": "File:Arabische Eroberung 2-ar.jpg",
+    "license": "Public domain",
+    "license_url": null,
+    "author": "Bassem Fleifel",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Arabische_Eroberung_2-ar.jpg",
+    "orig_size": [
+     12000,
+     7581
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "รัฐเคาะลีฟะฮ์อับบาซียะฮ์",
+    "extract": "รัฐเคาะลีฟะฮ์อับบาซียะฮ์ เป็นรัฐเคาะลีฟะฮ์ราชวงศ์ที่สามที่ดำรงตำแหน่งหลังจากนบีมุฮัมมัด ก่อตั้งโดยผู้เป็นลูกหลานของอับบาส อิบน์ อับดุลมุฏฏอลิบ ลุงของมุฮัมมัด ซึ่งเป็นที่มาของชื่อราชวงศ์ หลังจากโค่นล้มรัฐเคาะลีฟะฮ์อุมัยยะฮ์ในการปฏิวัติราชวงศ์อับบาซียะฮ์เมื่อ ค.ศ. 750 รัฐเคาะลีฟะฮ์ได้ตั้งศูนย์กลางรัฐบาลแห่งแรกที่กูฟะฮ์ (ปัจจุบันอยู่ในประเทศอิรัก) จากนั้นใน ค.ศ. 762 เคาะลีฟะฮ์อัลมันศูรได้สถาปนาเมืองแบกแดดใกล้กับบาบิโลน เมืองหลวงของจักรวรรดิบาบิโลนโบราณ แบกแดดจึงกลางเป็นศูนย์กลางในด้านวิทยาศาสตร์, วัฒนธรรม และสิ่งประดิษฐ์ในยุตที่รู้จักกันในชื่อ ยุคทองของอิสลาม นอกจากนี้ยังเป็นที่ตั้งของสถาบันการศึกษาที่สำคัญหลายแห่ง ได้แก่ บัยตุลฮิกมะฮ์ เช่นเดียวกันกับสภาพแวดล้อมที่มีความหลากหลายทางเชื้อชาติและหลายศาสนา จนทำให้ที่นี่มีชื่อเสียงไปทั่วโลกในฐานะ \"ศูนย์กลางแห่งการเรียนรู้\"",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B9%80%E0%B8%84%E0%B8%B2%E0%B8%B0%E0%B8%A5%E0%B8%B5%E0%B8%9F%E0%B8%B0%E0%B8%AE%E0%B9%8C%E0%B8%AD%E0%B8%B1%E0%B8%9A%E0%B8%9A%E0%B8%B2%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%B0%E0%B8%AE%E0%B9%8C",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "mughal",
+   "cat": "empire",
+   "title_th": "จักรวรรดิโมกุล (แผนที่)",
+   "title_en": "The Mughal Empire",
+   "image": {
+    "file": "File:Mughal-empire-map Firefly Upscaler, skala 2x.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Original: Santosh.mbahrm Derivative: Jacek Halicki",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mughal-empire-map_Firefly_Upscaler,_skala_2x.jpg",
+    "orig_size": [
+     1273,
+     1276
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "จักรวรรดิโมกุล",
+    "extract": "จักรวรรดิโมกุล เป็นจักรวรรดิซึ่งปกครองบริเวณอนุทวีปอินเดียในช่วงคริสต์ศตวรรษที่ 16 ถึง 19 จักรวรรดินี้สืบทอดอำนาจมาจากราชวงศ์เตมือร์ เริ่มก่อตั้งอาณาจักรในปี ค.ศ. 1526 ยุครุ่งเรืองที่สุดของอาณาจักรอยู่ในช่วงปลายคริสต์ศตวรรษที่ 17 ถึงต้นคริสต์ศตวรรษที่ 18 และครอบครองดินแดนส่วนใหญ่ในอนุทวีปอินเดีย นับแต่อ่าวเบงกอลทางตะวันออกไปจนถึง Balochistan ในทางตะวันตก และจากแคว้นแคชเมียร์ทางเหนือไปจนถึงกาเวรีในทางใต้ ประชากรของจักรวรรดิในยุคนั้นมีประมาณ 110-150 ล้านคน ดินแดนในครอบครองมีมากกว่า 3.2 ล้านตารางกิโลเมตร",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B9%82%E0%B8%A1%E0%B8%81%E0%B8%B8%E0%B8%A5",
+    "license": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "key": "songhai",
+   "cat": "empire",
+   "title_th": "จักรวรรดิซองเฮย์ (แผนที่)",
+   "title_en": "The Songhai Empire",
+   "image": {
+    "file": "File:SONGHAI empire map.PNG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "author": "No machine-readable author provided. Roke~commonswiki assumed (based on copyright claims).",
+    "source_url": "https://commons.wikimedia.org/wiki/File:SONGHAI_empire_map.PNG",
+    "orig_size": [
+     1580,
+     988
+    ]
+   },
+   "text": {
+    "lang": "th",
+    "title": "จักรวรรดิซองไฮ",
+    "extract": "จักรวรรดิซองไฮ หรือ จักรวรรดิซองเฮย์ เป็นจักรวรรดิที่ตั้งอยู่ในบริเวณแอฟริกาตะวันตกเฉียงเหนือ ตั้งแต่ต้นคริสต์ศตวรรษที่ 15 จนถึงปลายคริสต์ศตวรรษที่ 16 จักรวรรดิซองไฮก็เป็นจักรวรรดิที่ใหญ่ที่สุดในบรรดาจักรวรรดิของแอฟริกาโดยมีเมืองหลวงอยู่ที่กาว ชื่อจักรวรรดิเป็นชื่อเดียวกับกลุ่มชาติพันธุ์ชาวซองไฮ ที่เดิมเป็นรัฐเล็กๆ มาตั้งแต่คริสต์ศตวรรษที่ 11 บริเวณที่มีอำนาจอยู่ตรงโค้งแม่น้ำไนเจอร์ที่ปัจจุบันคือประเทศไนเจอร์และบูร์กินาฟาโซ",
+    "url": "https://th.wikipedia.org/wiki/%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4%E0%B8%8B%E0%B8%AD%E0%B8%87%E0%B9%84%E0%B8%AE",
     "license": "CC BY-SA 4.0"
    }
   }
